@@ -1,0 +1,7 @@
+denial_reason,claims,strongest_feature,value,lift,status
+CO-11,128,is_valid_pairing,0,5.85,OK
+CO-16,168,missing_field_type,Date of service,5.29,OK
+CO-18,101,is_duplicate_submission,1,8.16,OK
+CO-197,158,prior_auth_obtained,No,4.88,OK
+CO-29,119,days_to_submission,"(36.0, 390.0]",4.04,OK
+CO-50,215,dx_meets_coverage_criteria,No,3.26,OK

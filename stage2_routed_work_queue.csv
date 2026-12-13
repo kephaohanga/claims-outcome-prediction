@@ -1,0 +1,1038 @@
+claim_id,service_date,payer,provider,billed_amount,denial_probability,predicted_reason,route_to
+CLM-12204,2026-05-04,UnitedHealth,Dr. Michelle Kowalski,3357.2,0.9988,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12240,2026-08-11,Aetna,Dr. Steven Whitfield,3070.51,0.9982,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11890,2026-07-14,Aetna,Dr. Michael Reyes,3152.7,0.9972,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10776,2026-06-01,UnitedHealth,Dr. Robert Iwu,2616.84,0.9971,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12175,2026-03-02,BCBS,Dr. Robert Iwu,2964.64,0.9968,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10847,2025-09-12,UnitedHealth,Dr. Robert Patel,2973.02,0.9968,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11465,2025-09-08,UnitedHealth,Dr. Brian Whitfield,3329.34,0.9956,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11933,2025-12-30,UnitedHealth,Dr. Brian Whitfield,3354.59,0.9956,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12151,2026-05-31,UnitedHealth,Dr. Eric Singh,3235.24,0.9956,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12007,2025-10-31,UnitedHealth,Dr. Linda Santos,2573.82,0.9956,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10873,2026-06-19,UnitedHealth,Dr. Jennifer Tanaka,3234.92,0.9955,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11984,2026-08-01,Medicare,Dr. Jennifer Tanaka,3240.81,0.9948,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07138,2025-10-06,Medicare,Dr. Jennifer Tanaka,2872.17,0.9948,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12234,2026-07-19,Medicare,Dr. Jennifer Berger,3200.34,0.9946,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12170,2026-04-10,UnitedHealth,Dr. Maria Fitzgerald,2972.79,0.9944,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12188,2026-06-18,BCBS,Dr. Michelle Chen,3178.07,0.9944,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07185,2025-09-18,UnitedHealth,Dr. Nancy Brooks,2794.99,0.9942,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12015,2026-03-09,UnitedHealth,Dr. Jennifer Tanaka,3186.95,0.9942,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10230,2025-11-01,UnitedHealth,Dr. John Iwu,2854.64,0.994,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11282,2026-07-04,UnitedHealth,Dr. Jennifer Tanaka,2750.28,0.9939,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09881,2026-04-20,Aetna,Dr. Michelle Kowalski,2941.67,0.9938,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12071,2025-12-02,BCBS,Dr. Kevin Marsh,3194.46,0.9937,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12096,2026-03-03,UnitedHealth,Dr. Jennifer Tanaka,2828.04,0.9935,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12201,2026-05-11,BCBS,Dr. Eric Nguyen,3368.75,0.9932,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08712,2026-02-09,Cigna,Dr. Jennifer Tanaka,3333.87,0.9927,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09155,2026-02-15,Aetna,Dr. Steven Whitfield,3034.8,0.9924,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12153,2026-05-20,BCBS,Dr. Patricia Berger,2973.83,0.9917,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11401,2026-03-26,UnitedHealth,Dr. Brian Whitfield,3156.87,0.9913,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12192,2026-02-21,BCBS,Dr. Steven Santos,3196.23,0.9911,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12140,2025-11-23,Aetna,Dr. James Whitfield,2743.75,0.9909,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10339,2026-05-11,Medicare,Dr. Steven Alvarez,2644.32,0.9908,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12237,2026-08-11,Aetna,Dr. Steven Whitfield,3070.51,0.9904,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11708,2026-07-03,Aetna,Dr. James Whitfield,2709.8,0.9901,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07229,2025-11-14,UnitedHealth,Dr. Steven Whitfield,2644.53,0.99,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09940,2026-04-12,UnitedHealth,Dr. Steven Kowalski,2608.41,0.9899,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12194,2026-03-16,BCBS,Dr. Eric Tanaka,2567.02,0.9897,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08311,2026-01-07,UnitedHealth,Dr. Eric Nguyen,3201.59,0.9896,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11586,2026-07-27,UnitedHealth,Dr. Brian Chen,3029.09,0.9894,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09948,2025-10-06,Aetna,Dr. James Whitfield,2727.54,0.9892,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05851,2025-08-16,UnitedHealth,Dr. Eric Tanaka,2803.81,0.9889,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09603,2026-04-07,Medicare,Dr. Carlos Santos,3046.69,0.9889,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09550,2026-03-19,BCBS,Dr. Michelle Kowalski,3178.08,0.9888,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11756,2026-07-25,Medicare,Dr. Brian Chen,3002.14,0.9888,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08573,2026-01-03,Medicare,Dr. Eric Singh,3395.89,0.9886,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-05883,2025-08-15,Aetna,Dr. Brian Tanaka,3013.23,0.9878,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12227,2026-06-10,BCBS,Dr. Linda Kowalski,3173.39,0.9878,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11111,2026-06-27,BCBS,Dr. Robert Iwu,3207.56,0.9872,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11961,2026-07-22,Medicare,Dr. Steven Whitfield,2879.79,0.9871,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11631,2026-08-03,UnitedHealth,Dr. Steven Patel,3305.65,0.9867,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07872,2025-11-12,Medicare,Dr. David Fitzgerald,2613.54,0.9866,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08591,2025-12-30,Cigna,Dr. Robert Patel,3116.83,0.9856,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10908,2026-06-06,UnitedHealth,Dr. Patricia Patel,2824.12,0.9845,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11958,2025-11-15,Cigna,Dr. Kevin Berger,3234.36,0.9842,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11203,2026-07-03,UnitedHealth,Dr. Jennifer Tanaka,3292.36,0.9837,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07525,2025-10-24,Cigna,Dr. Robert Iwu,3347.81,0.9833,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12235,2026-06-29,BCBS,Dr. Eric Singh,3400.67,0.9823,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-05753,2025-08-16,BCBS,Dr. Robert Iwu,3284.75,0.9816,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12110,2025-12-25,Cigna,Dr. James Whitfield,2679.6,0.9815,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06740,2025-09-29,BCBS,Dr. Robert Iwu,2685.58,0.9805,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11414,2026-07-19,Medicare,Dr. Brian Chen,3131.82,0.9804,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08965,2026-02-25,BCBS,Dr. David Mbeki,2820.95,0.98,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11014,2026-06-27,Medicare,Dr. Linda Santos,3204.86,0.9791,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09428,2026-03-24,Aetna,Dr. Steven Patel,2661.14,0.9785,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08592,2026-01-11,Cigna,Dr. Steven Whitfield,3256.73,0.9769,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06805,2025-10-21,Cigna,Dr. Steven Patel,2619.8,0.9764,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06444,2025-09-11,Medicare,Dr. Steven Marsh,3129.96,0.9763,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09400,2026-03-16,Medicare,Dr. Kevin Berger,2837.46,0.9757,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11326,2026-07-07,Medicare,Dr. Patricia Patel,3012.68,0.9747,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07617,2025-11-29,Aetna,Dr. Laura Fitzgerald,3389.56,0.9746,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08524,2026-01-30,Cigna,Dr. Carlos Santos,2670.19,0.9743,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07509,2025-11-17,BCBS,Dr. James Whitfield,3185.9,0.9737,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07846,2025-12-09,BCBS,Dr. Laura Singh,2704.14,0.9729,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12107,2026-01-31,UnitedHealth,Dr. Linda Delgado,2743.14,0.9715,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12078,2026-06-02,BCBS,Dr. John Iwu,2878.45,0.971,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10963,2026-06-10,Aetna,Dr. Carlos Santos,3428.82,0.9709,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11952,2025-11-07,Aetna,Dr. Linda Delgado,2645.45,0.9691,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11144,2025-09-30,Aetna,Dr. Linda Delgado,2805.06,0.9691,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12217,2026-06-01,UnitedHealth,Dr. Linda Delgado,2650.97,0.9689,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12173,2026-01-25,UnitedHealth,Dr. Carlos Santos,2663.37,0.9677,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09609,2026-03-28,Medicare,Dr. Linda Delgado,2878.99,0.9668,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09479,2026-03-22,Medicare,Dr. Linda Delgado,2799.46,0.9668,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11932,2026-08-12,Aetna,Dr. Linda Delgado,2926.39,0.9664,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06025,2025-08-26,BCBS,Dr. Kevin Reyes,3134.95,0.966,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11767,2026-08-06,BCBS,Dr. Robert Mbeki,3068.92,0.966,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10212,2026-04-19,Aetna,Dr. Linda Delgado,3408.57,0.9647,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10483,2026-05-17,UnitedHealth,Dr. Maria Fitzgerald,3090.49,0.9642,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09780,2026-04-19,Cigna,Dr. Carlos Santos,2598.96,0.9634,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11657,2026-06-29,Aetna,Dr. Linda Delgado,2756.05,0.9631,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06666,2025-09-23,Medicare,Dr. Michelle Kowalski,2759.95,0.9629,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09436,2025-09-02,BCBS,Dr. Eric Singh,3069.25,0.9627,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07726,2025-12-03,UnitedHealth,Dr. Carlos Santos,3043.59,0.9627,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11988,2026-03-09,UnitedHealth,Dr. Jennifer Tanaka,3186.95,0.9624,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10607,2025-09-12,UnitedHealth,Dr. Jennifer Tanaka,2768.82,0.9624,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12101,2026-04-05,UnitedHealth,Dr. John Nguyen,3196.74,0.9622,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09535,2026-04-02,Medicare,Dr. Carlos Santos,3046.11,0.9619,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07749,2025-12-15,Medicare,Dr. Carlos Santos,3402.26,0.9619,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12222,2026-05-18,UnitedHealth,Dr. Linda Delgado,2944.7,0.9615,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11370,2025-12-21,Cigna,Dr. Brian Tanaka,3244.79,0.9612,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08531,2025-12-28,UnitedHealth,Dr. Linda Delgado,2844.02,0.9612,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12035,2026-03-16,Cigna,Dr. Jennifer Tanaka,2853.72,0.9612,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07720,2025-11-30,Medicare,Dr. Linda Delgado,3448.58,0.9609,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09707,2026-04-04,Medicare,Dr. Linda Delgado,2837.54,0.9608,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05803,2025-08-16,UnitedHealth,Dr. Linda Delgado,3370.76,0.9606,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07459,2025-11-18,UnitedHealth,Dr. Linda Delgado,3410.37,0.9606,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12154,2026-03-08,Aetna,Dr. Maria Whitfield,3378.89,0.9592,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12100,2026-02-02,BCBS,Dr. Jennifer Osei,3436.09,0.9592,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12189,2026-06-07,Aetna,Dr. Jennifer Tanaka,3119.05,0.9592,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08647,2026-01-23,Cigna,Dr. Nancy Brooks,2651.72,0.9592,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09980,2026-04-16,Aetna,Dr. Carlos Santos,2896.45,0.9576,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08595,2026-01-19,Cigna,Dr. James Whitfield,2766.61,0.9576,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08462,2026-01-03,BCBS,Dr. Michael Reyes,2919.67,0.9552,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11676,2026-06-27,Aetna,Dr. Michael Reyes,2830.68,0.9552,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06928,2025-09-15,BCBS,Dr. Angela Osei,3373.79,0.9552,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11823,2026-08-10,Medicare,Dr. Linda Delgado,3031.88,0.9548,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10090,2026-05-05,UnitedHealth,Dr. Carlos Santos,3383.41,0.9545,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12200,2026-07-02,UnitedHealth,Dr. Michelle Kowalski,3332.61,0.9544,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09385,2026-03-23,UnitedHealth,Dr. Steven Chen,3352.77,0.9542,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11727,2025-08-17,Cigna,Dr. Jennifer Tanaka,3061.0,0.9542,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09817,2026-04-01,Medicare,Dr. Linda Delgado,2869.14,0.9539,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10070,2026-04-18,Medicare,Dr. Linda Delgado,3366.67,0.9539,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12203,2026-05-16,BCBS,Dr. Maria Fitzgerald,2839.84,0.9538,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12236,2026-08-03,Aetna,Dr. Robert Alvarez,2686.74,0.9535,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11166,2025-08-17,UnitedHealth,Dr. Maria Berger,3405.98,0.9535,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12167,2026-06-10,UnitedHealth,Dr. Maria Fitzgerald,2768.69,0.9535,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08590,2026-01-19,Aetna,Dr. Carlos Santos,2819.33,0.9534,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10794,2025-10-08,UnitedHealth,Dr. Laura Singh,3130.93,0.952,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12034,2026-01-27,UnitedHealth,Dr. Angela Delgado,2576.82,0.952,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12181,2026-05-26,UnitedHealth,Dr. Eric Nguyen,2768.02,0.952,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12208,2026-06-08,UnitedHealth,Dr. John Iwu,3179.45,0.952,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12163,2026-05-12,UnitedHealth,Dr. Eric Nguyen,13127.2,0.952,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12185,2026-07-25,Cigna,Dr. Kevin Marsh,2970.76,0.9519,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11130,2025-11-02,Cigna,Dr. Kevin Marsh,2938.03,0.9519,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12210,2026-06-16,Cigna,Dr. Steven Chen,2967.78,0.9519,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12161,2026-06-09,Cigna,Dr. James Reyes,2658.21,0.9519,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-06077,2025-08-20,Aetna,Dr. Steven Mbeki,2872.15,0.9517,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07989,2025-12-17,Aetna,Dr. John Whitfield,3204.4,0.9511,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07290,2025-11-08,Cigna,Dr. Linda Delgado,2551.27,0.951,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07511,2025-11-16,UnitedHealth,Dr. Robert Mbeki,2627.14,0.9509,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07397,2025-10-06,Cigna,Dr. Linda Delgado,3346.05,0.9509,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12051,2025-11-05,UnitedHealth,Dr. James Reyes,3053.27,0.9506,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10712,2025-11-29,UnitedHealth,Dr. Michelle Chen,3407.7,0.9506,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12178,2026-07-01,UnitedHealth,Dr. Karen Marsh,3289.5,0.9506,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12179,2026-02-07,UnitedHealth,Dr. David Santos,4403.57,0.9506,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11033,2025-12-03,Cigna,Dr. Linda Kowalski,3392.53,0.9504,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11771,2025-09-14,Cigna,Dr. David Fitzgerald,3441.74,0.9498,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12138,2025-12-21,UnitedHealth,Dr. Eric Singh,3382.9,0.9497,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12172,2026-03-04,Cigna,Dr. Kevin Marsh,3056.69,0.9494,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11969,2025-11-29,UnitedHealth,Dr. Nancy Brooks,3437.89,0.9493,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08222,2025-12-29,UnitedHealth,Dr. Jennifer Osei,2852.04,0.949,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07016,2025-10-28,UnitedHealth,Dr. Patricia Berger,2651.03,0.949,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09343,2026-03-13,UnitedHealth,Dr. Patricia Berger,2635.9,0.948,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08541,2026-01-25,UnitedHealth,Dr. Patricia Berger,2646.5,0.948,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11380,2025-10-30,Aetna,Dr. Eric Nguyen,12760.64,0.948,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12137,2026-02-17,BCBS,Dr. Linda Santos,2843.91,0.948,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09530,2025-09-15,BCBS,Dr. Eric Nguyen,17687.04,0.948,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-06091,2025-08-19,Aetna,Dr. Maria Whitfield,2869.03,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08431,2026-01-06,Aetna,Dr. Maria Whitfield,2687.49,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07449,2025-11-06,BCBS,Dr. Jennifer Tanaka,2595.72,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07434,2025-11-08,BCBS,Dr. Steven Mbeki,2828.04,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12012,2026-08-12,BCBS,Dr. Brian Tanaka,2944.76,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11107,2026-06-06,Aetna,Dr. Steven Mbeki,3330.38,0.9479,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10502,2026-05-29,Aetna,Dr. Carlos Santos,2662.46,0.9478,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06251,2025-09-15,BCBS,Dr. Carlos Santos,2972.88,0.9478,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12026,2026-02-19,UnitedHealth,Dr. Steven Whitfield,16527.78,0.9477,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11908,2025-11-26,UnitedHealth,Dr. Eric Tanaka,3352.13,0.9477,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12198,2026-07-21,BCBS,Dr. Kevin Berger,2884.72,0.9476,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12048,2025-11-28,Aetna,Dr. Robert Alvarez,2595.88,0.9476,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11978,2025-09-27,BCBS,Dr. Karen Marsh,2872.27,0.9476,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12030,2025-11-09,Cigna,Dr. John Nguyen,2698.64,0.9473,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12219,2026-08-10,Cigna,Dr. Angela Delgado,2620.01,0.9473,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12183,2026-07-18,Cigna,Dr. Robert Iwu,2752.62,0.9473,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10353,2025-11-04,Cigna,Dr. Robert Patel,2657.39,0.9473,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11546,2025-12-09,Cigna,Dr. Maria Fitzgerald,3357.23,0.9473,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08372,2026-01-06,Aetna,Dr. Laura Singh,3247.01,0.947,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12079,2026-02-24,BCBS,Dr. Michelle Kowalski,2797.7,0.9468,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10637,2026-04-29,UnitedHealth,Dr. Maria Berger,2611.83,0.9467,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11286,2026-06-14,Aetna,Dr. Maria Berger,3193.08,0.9465,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11977,2026-01-15,Aetna,Dr. David Mbeki,3030.02,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12186,2026-03-02,Aetna,Dr. David Santos,2597.77,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12190,2026-02-21,BCBS,Dr. Steven Santos,3196.23,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09574,2025-09-04,Aetna,Dr. David Santos,3344.7,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12000,2025-12-02,BCBS,Dr. Kevin Marsh,3194.46,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11416,2025-12-30,Aetna,Dr. Steven Santos,3081.06,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12223,2026-06-21,Aetna,Dr. James Reyes,3206.61,0.9464,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10153,2026-04-10,UnitedHealth,Dr. Jennifer Tanaka,2802.33,0.9461,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12157,2025-12-07,Medicare,Dr. Eric Singh,3332.41,0.9455,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12224,2026-05-16,UnitedHealth,Dr. Robert Mbeki,2743.53,0.9455,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12117,2026-01-25,BCBS,Dr. Eric Singh,3165.46,0.9455,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11849,2025-10-25,Aetna,Dr. Robert Iwu,2789.13,0.9454,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11883,2025-09-28,Aetna,Dr. John Nguyen,3199.34,0.9447,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11937,2026-01-12,BCBS,Dr. Robert Iwu,3091.86,0.9447,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12118,2026-05-20,BCBS,Dr. Patricia Berger,2973.83,0.9447,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12191,2026-07-28,BCBS,Dr. Robert Iwu,2693.96,0.9447,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12195,2026-06-25,Cigna,Dr. Laura Singh,2688.85,0.9446,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12218,2026-06-15,Cigna,Dr. Eric Singh,3290.9,0.9446,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12225,2026-08-12,Cigna,Dr. Eric Tanaka,3090.4,0.9446,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11485,2025-11-20,Cigna,Dr. Eric Tanaka,2734.61,0.9446,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10728,2026-05-21,Medicare,Dr. Angela Osei,2972.07,0.9443,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07125,2025-10-02,Medicare,Dr. Robert Mbeki,2964.13,0.9443,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08886,2025-11-25,Medicare,Dr. David Mbeki,3051.92,0.9443,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12088,2026-04-22,Cigna,Dr. James Whitfield,2566.57,0.9441,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-06721,2025-09-28,UnitedHealth,Dr. Linda Delgado,3314.87,0.9435,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11467,2026-06-29,Medicare,Dr. Eric Singh,3301.01,0.9434,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11005,2026-05-28,Cigna,Dr. Linda Santos,2857.42,0.9433,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09282,2026-02-26,Cigna,Dr. Linda Kowalski,2864.01,0.9433,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07959,2025-12-15,Aetna,Dr. Eric Nguyen,3001.84,0.9432,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09169,2026-02-24,UnitedHealth,Dr. Steven Alvarez,3313.53,0.943,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06269,2025-08-15,BCBS,Dr. Eric Nguyen,2749.82,0.9429,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08502,2025-12-27,Aetna,Dr. Eric Nguyen,2848.65,0.9429,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12196,2026-05-15,Cigna,Dr. Steven Whitfield,2871.49,0.9424,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11998,2025-11-09,Cigna,Dr. Brian Whitfield,2888.28,0.9424,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-05944,2025-08-30,UnitedHealth,Dr. Patricia Berger,3180.76,0.9423,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08051,2025-11-24,UnitedHealth,Dr. Steven Nguyen,2576.4,0.942,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10008,2026-04-19,UnitedHealth,Dr. Laura Fitzgerald,2700.52,0.942,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09612,2026-03-21,UnitedHealth,Dr. Patricia Berger,3291.0,0.9419,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11426,2026-03-23,UnitedHealth,Dr. Robert Patel,3377.78,0.9419,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10950,2026-02-10,UnitedHealth,Dr. Patricia Berger,2780.31,0.9419,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12102,2026-04-04,Aetna,Dr. Laura Singh,3016.19,0.9418,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07572,2025-12-01,Cigna,Dr. Eric Nguyen,2943.69,0.9415,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12049,2026-02-03,Aetna,Dr. James Whitfield,3159.43,0.9414,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12221,2026-06-30,Aetna,Dr. Kevin Reyes,3013.72,0.9414,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09818,2025-09-22,Aetna,Dr. Carlos Whitfield,2782.4,0.9414,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11850,2025-11-22,BCBS,Dr. Kevin Reyes,2605.18,0.9414,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11971,2026-07-06,Cigna,Dr. Eric Singh,3170.29,0.9412,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12233,2026-07-08,Cigna,Dr. Angela Osei,2740.7,0.9408,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08096,2026-01-02,Medicare,Dr. Angela Osei,3389.82,0.9403,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10514,2026-02-01,UnitedHealth,Dr. Linda Delgado,3003.78,0.9403,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06201,2025-08-29,Aetna,Dr. Nancy Brooks,2598.28,0.9401,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07988,2025-12-28,UnitedHealth,Dr. Eric Tanaka,2804.57,0.9399,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09421,2026-03-26,UnitedHealth,Dr. Maria Fitzgerald,2828.57,0.9399,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09750,2026-04-11,UnitedHealth,Dr. Michelle Kowalski,2952.17,0.9397,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11671,2025-12-31,Aetna,Dr. Steven Whitfield,2955.87,0.9396,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12177,2026-03-02,BCBS,Dr. Brian Whitfield,3427.62,0.9396,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12092,2026-02-08,Aetna,Dr. David Fitzgerald,3271.21,0.9396,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09906,2026-03-18,Cigna,Dr. Nancy Brooks,3195.6,0.9393,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12081,2026-01-15,BCBS,Dr. Steven Nguyen,2601.59,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11477,2026-01-12,Aetna,Dr. Kevin Reyes,2823.52,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12226,2026-07-16,Aetna,Dr. Steven Nguyen,3250.56,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11960,2026-01-01,Aetna,Dr. Patricia Patel,3237.15,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10942,2026-06-16,Aetna,Dr. Carlos Santos,2697.86,0.9391,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11330,2025-11-26,BCBS,Dr. Patricia Patel,3233.79,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11993,2026-02-02,BCBS,Dr. James Whitfield,2947.47,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09392,2025-09-17,BCBS,Dr. Steven Chen,4176.87,0.9391,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07711,2025-12-07,Aetna,Dr. Steven Alvarez,3440.5,0.939,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12093,2025-11-09,Aetna,Dr. Eric Nguyen,3378.59,0.9388,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08052,2025-12-02,BCBS,Dr. Steven Nguyen,3115.15,0.9379,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11490,2026-07-11,BCBS,Dr. Karen Marsh,2781.47,0.9379,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11891,2026-07-21,Aetna,Dr. Steven Santos,3436.64,0.9379,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12116,2025-11-23,Aetna,Dr. James Whitfield,2743.75,0.9376,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12011,2025-09-08,UnitedHealth,Dr. Kevin Berger,2803.64,0.9375,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12230,2026-06-25,Medicare,Dr. Patricia Patel,2602.07,0.9373,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12213,2026-08-13,Aetna,Dr. Steven Mbeki,2627.5,0.9371,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12184,2026-02-01,Aetna,Dr. Kevin Marsh,2738.12,0.937,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11705,2026-08-04,UnitedHealth,Dr. Angela Delgado,3094.59,0.9369,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09875,2026-04-11,UnitedHealth,Dr. Angela Delgado,3142.13,0.9361,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12108,2026-08-14,Aetna,Dr. Eric Nguyen,3396.46,0.9359,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06300,2025-09-19,UnitedHealth,Dr. Robert Iwu,3233.38,0.9358,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12238,2026-08-07,UnitedHealth,Dr. David Fitzgerald,2625.92,0.9356,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-12231,2026-07-01,UnitedHealth,Dr. Steven Whitfield,3250.81,0.9356,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09880,2026-03-25,Medicare,Dr. David Santos,3321.72,0.9354,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07643,2025-12-05,UnitedHealth,Dr. Brian Whitfield,3424.03,0.9354,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09957,2026-01-07,UnitedHealth,Dr. Robert Patel,3416.45,0.9353,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06491,2025-09-09,Medicare,Dr. Jennifer Osei,2933.79,0.9353,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09092,2026-02-17,Cigna,Dr. Linda Santos,3037.88,0.9353,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07843,2025-10-24,UnitedHealth,Dr. Patricia Berger,2980.09,0.9353,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12083,2025-09-27,Aetna,Dr. Steven Marsh,2960.63,0.9352,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-06182,2025-08-26,BCBS,Dr. David Fitzgerald,2745.92,0.9351,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10710,2026-03-02,UnitedHealth,Dr. Robert Mbeki,2722.82,0.935,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08251,2025-12-31,Cigna,Dr. Maria Fitzgerald,3295.81,0.9348,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12239,2026-08-07,Aetna,Dr. Robert Mbeki,3364.06,0.9346,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-09595,2026-03-20,UnitedHealth,Dr. Jennifer Berger,2573.13,0.9345,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09396,2026-03-23,UnitedHealth,Dr. Laura Singh,2972.62,0.9342,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12095,2025-10-05,Aetna,Dr. Angela Osei,3110.5,0.934,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10272,2026-04-14,UnitedHealth,Dr. James Whitfield,2709.91,0.9336,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09981,2026-01-12,Aetna,Dr. Robert Mbeki,2655.6,0.9335,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09138,2025-11-27,Aetna,Dr. Steven Alvarez,2651.1,0.933,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12209,2026-03-08,Aetna,Dr. Robert Patel,2761.39,0.932,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10288,2026-05-07,UnitedHealth,Dr. Linda Santos,2616.72,0.9319,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07083,2025-10-23,UnitedHealth,Dr. Eric Singh,14455.33,0.9319,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10522,2026-05-15,Aetna,Dr. Robert Mbeki,3079.63,0.9317,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08352,2025-12-29,BCBS,Dr. Nancy Brooks,3233.05,0.9316,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07704,2025-11-08,Aetna,Dr. Nancy Brooks,3426.54,0.9316,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10772,2026-04-12,BCBS,Dr. Steven Patel,2570.18,0.9315,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09735,2026-03-30,UnitedHealth,Dr. Brian Tanaka,3201.85,0.9309,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12215,2026-05-31,UnitedHealth,Dr. John Iwu,2600.5,0.9301,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-08530,2025-12-28,Cigna,Dr. James Whitfield,2747.37,0.9295,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09128,2026-02-22,Cigna,Dr. Linda Kowalski,3315.66,0.9295,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08221,2025-12-23,Cigna,Dr. Steven Nguyen,3001.84,0.9295,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06331,2025-09-04,Cigna,Dr. Robert Mbeki,3189.39,0.9294,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07044,2025-10-04,Aetna,Dr. Maria Fitzgerald,3106.19,0.9292,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08574,2026-01-06,Aetna,Dr. Laura Fitzgerald,2858.22,0.9292,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10012,2026-04-12,Aetna,Dr. Steven Nguyen,2572.12,0.9289,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06565,2025-09-11,BCBS,Dr. Nancy Brooks,3288.89,0.9289,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10855,2026-06-03,Aetna,Dr. Jennifer Tanaka,3247.66,0.9281,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09873,2026-04-06,UnitedHealth,Dr. Eric Nguyen,2700.94,0.928,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10926,2026-06-06,Cigna,Dr. Laura Singh,2973.62,0.9277,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07573,2025-08-27,Cigna,Dr. Eric Tanaka,2626.43,0.9273,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09841,2026-04-04,UnitedHealth,Dr. Maria Fitzgerald,3262.03,0.9271,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09788,2026-03-10,UnitedHealth,Dr. Brian Tanaka,2946.88,0.927,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08921,2026-02-20,UnitedHealth,Dr. David Fitzgerald,2791.01,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10787,2026-06-08,UnitedHealth,Dr. Brian Whitfield,14248.12,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10754,2026-06-06,UnitedHealth,Dr. Michelle Kowalski,3050.64,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06607,2025-09-27,UnitedHealth,Dr. Brian Whitfield,2726.8,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10351,2026-05-12,UnitedHealth,Dr. Laura Singh,3117.45,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07844,2025-12-13,UnitedHealth,Dr. Brian Chen,3100.13,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09339,2026-03-11,UnitedHealth,Dr. Steven Whitfield,2677.34,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06870,2025-10-16,UnitedHealth,Dr. Steven Whitfield,3100.91,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10727,2026-06-03,UnitedHealth,Dr. Eric Singh,15392.46,0.9268,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08373,2025-12-30,Medicare,Dr. Eric Singh,3265.82,0.9267,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07227,2025-10-17,Medicare,Dr. Eric Singh,3068.11,0.9267,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08149,2025-12-02,Medicare,Dr. Eric Singh,3020.05,0.9267,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10027,2026-04-26,UnitedHealth,Dr. Linda Delgado,3367.4,0.9267,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07360,2025-10-26,UnitedHealth,Dr. David Fitzgerald,2789.7,0.9264,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09635,2026-03-23,Cigna,Dr. Jennifer Tanaka,3226.29,0.9262,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07591,2025-11-15,Medicare,Dr. Patricia Patel,2617.11,0.9259,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06758,2025-09-23,Medicare,Dr. Nancy Brooks,3403.27,0.9259,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11418,2026-07-09,Medicare,Dr. James Whitfield,2700.19,0.9259,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11303,2026-06-12,Medicare,Dr. James Whitfield,2854.95,0.9259,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08984,2026-02-04,Cigna,Dr. David Fitzgerald,2685.92,0.9249,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09559,2026-02-26,Cigna,Dr. Brian Chen,3299.12,0.9249,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11867,2026-08-05,UnitedHealth,Dr. Eric Tanaka,3217.54,0.9243,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11563,2026-06-29,Aetna,Dr. David Fitzgerald,18385.36,0.9243,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08131,2025-12-02,BCBS,Dr. Steven Whitfield,3148.94,0.9243,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08665,2026-01-27,Medicare,Dr. James Reyes,3685.89,0.9243,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08380,2026-01-21,UnitedHealth,Dr. David Fitzgerald,15651.41,0.9241,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08785,2026-02-16,UnitedHealth,Dr. Brian Whitfield,2765.99,0.9241,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10581,2026-06-01,UnitedHealth,Dr. David Fitzgerald,2743.49,0.9241,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05858,2025-08-22,UnitedHealth,Dr. David Fitzgerald,3348.12,0.9241,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10182,2026-01-29,UnitedHealth,Dr. Linda Kowalski,3240.58,0.924,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11663,2026-07-21,UnitedHealth,Dr. Eric Singh,3426.53,0.924,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12061,2026-07-21,UnitedHealth,Dr. Eric Nguyen,2845.84,0.924,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07608,2025-11-10,UnitedHealth,Dr. Eric Nguyen,2980.33,0.924,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11834,2026-07-28,Aetna,Dr. Patricia Patel,3014.58,0.9238,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-08427,2026-01-23,Cigna,Dr. Michelle Chen,3440.81,0.9237,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11309,2026-07-04,UnitedHealth,Dr. Linda Delgado,3167.33,0.9234,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11678,2026-06-07,BCBS,Dr. Steven Patel,2951.47,0.9234,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12044,2026-07-04,BCBS,Dr. Carlos Santos,3307.51,0.9231,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11749,2026-08-06,Medicare,Dr. Jennifer Tanaka,2688.26,0.9231,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10423,2026-05-19,Medicare,Dr. Jennifer Tanaka,2784.54,0.9231,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08394,2026-01-17,Medicare,Dr. Steven Alvarez,2877.69,0.9231,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08788,2026-02-15,Medicare,Dr. Jennifer Osei,4668.07,0.9231,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-05954,2025-08-17,Medicare,Dr. Jennifer Tanaka,3359.88,0.9225,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09901,2026-04-19,UnitedHealth,Dr. Maria Whitfield,3191.85,0.9222,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10711,2026-06-06,Aetna,Dr. David Fitzgerald,3264.45,0.9217,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10981,2026-05-27,Medicare,Dr. Eric Tanaka,2665.98,0.9212,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11955,2026-08-02,Medicare,Dr. Eric Tanaka,2597.18,0.9212,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10683,2026-05-24,Medicare,Dr. Eric Singh,2735.16,0.9212,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06902,2025-10-16,Medicare,Dr. Carlos Santos,2682.98,0.9212,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11919,2026-05-09,UnitedHealth,Dr. Carlos Santos,2678.77,0.9211,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09344,2026-03-09,UnitedHealth,Dr. Steven Santos,2782.58,0.9208,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11196,2026-07-05,UnitedHealth,Dr. Linda Delgado,3432.5,0.9207,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07264,2025-11-16,UnitedHealth,Dr. David Fitzgerald,3057.71,0.919,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11368,2026-07-20,UnitedHealth,Dr. Michelle Kowalski,3030.52,0.919,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06792,2025-10-19,UnitedHealth,Dr. Steven Whitfield,3215.46,0.919,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08659,2026-02-09,UnitedHealth,Dr. Brian Chen,3416.04,0.919,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11399,2026-07-23,UnitedHealth,Dr. Eric Tanaka,3080.25,0.919,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07245,2025-10-31,Aetna,Dr. Patricia Patel,3341.36,0.9188,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06550,2025-09-07,BCBS,Dr. Eric Singh,14431.44,0.9188,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11242,2026-06-21,Medicare,Dr. Steven Whitfield,3338.35,0.9182,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11208,2026-06-18,Medicare,Dr. Steven Marsh,3366.97,0.9182,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11564,2026-07-05,Medicare,Dr. David Fitzgerald,13791.12,0.9182,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11677,2026-07-23,Medicare,Dr. David Fitzgerald,3132.16,0.9182,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06358,2025-08-23,UnitedHealth,Dr. Eric Tanaka,2934.33,0.9181,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11556,2026-07-19,UnitedHealth,Dr. Eric Nguyen,3301.47,0.9179,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06174,2025-08-26,UnitedHealth,Dr. David Fitzgerald,2947.19,0.9175,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08594,2025-11-13,Aetna,Dr. Linda Delgado,2775.54,0.9175,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10324,2026-05-02,UnitedHealth,Dr. Steven Marsh,2985.14,0.9175,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09291,2026-03-14,Medicare,Dr. Carlos Santos,3010.26,0.9172,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12155,2025-12-12,BCBS,Dr. Kevin Marsh,3095.1,0.9155,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07662,2025-12-13,Medicare,Dr. Eric Tanaka,2803.43,0.9155,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08508,2026-01-22,UnitedHealth,Dr. Brian Tanaka,3378.42,0.9154,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09716,2026-04-03,UnitedHealth,Dr. Jennifer Osei,3261.72,0.9154,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10427,2026-04-07,BCBS,Dr. Steven Whitfield,3236.77,0.9153,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12141,2025-11-08,UnitedHealth,Dr. Eric Singh,3408.8,0.9143,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11745,2026-08-01,Medicare,Dr. Jennifer Tanaka,3240.81,0.9143,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09136,2026-02-26,UnitedHealth,Dr. Jennifer Tanaka,2834.81,0.914,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-05888,2025-08-17,UnitedHealth,Dr. Brian Tanaka,3446.11,0.914,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12075,2026-07-08,Cigna,Dr. Robert Patel,2922.18,0.9139,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09505,2026-03-19,Cigna,Dr. Eric Singh,2995.9,0.9136,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10539,2026-05-24,UnitedHealth,Dr. Angela Osei,2877.6,0.9128,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-12220,2026-04-12,BCBS,Dr. Maria Berger,3442.87,0.9128,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10749,2026-06-04,Medicare,Dr. David Santos,2591.77,0.9128,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07860,2025-12-14,UnitedHealth,Dr. Michelle Kowalski,15777.56,0.9127,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12216,2026-04-24,BCBS,Dr. Robert Patel,3445.9,0.9122,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-11001,2026-06-29,UnitedHealth,Dr. Jennifer Tanaka,2894.79,0.9122,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12164,2026-07-17,BCBS,Dr. Nancy Brooks,2849.46,0.9121,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11755,2026-08-06,UnitedHealth,Dr. James Reyes,3073.13,0.912,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11987,2025-08-28,BCBS,Dr. Steven Chen,2621.13,0.9117,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-07760,2025-10-28,Medicare,Dr. Robert Mbeki,2900.82,0.9115,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09061,2026-03-09,Aetna,Dr. Linda Delgado,3321.3,0.9114,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06178,2025-08-26,Cigna,Dr. Steven Chen,2618.28,0.9114,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10064,2026-04-26,Medicare,Dr. Linda Delgado,3348.19,0.9107,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10258,2026-05-12,Medicare,Dr. Jennifer Tanaka,3432.31,0.9099,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07315,2025-11-20,UnitedHealth,Dr. Eric Singh,3335.45,0.9099,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11291,2026-07-10,Medicare,Dr. Jennifer Tanaka,3188.74,0.9099,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08593,2026-01-22,Medicare,Dr. Patricia Berger,2809.63,0.9095,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10684,2026-05-13,Medicare,Dr. Robert Patel,2985.2,0.9095,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-07001,2025-10-28,UnitedHealth,Dr. Steven Kowalski,3398.5,0.9092,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06780,2025-10-06,Medicare,Dr. Jennifer Tanaka,2872.17,0.9092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09865,2026-04-10,Medicare,Dr. Maria Whitfield,2993.43,0.9092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11574,2026-07-30,UnitedHealth,Dr. Steven Patel,2645.16,0.9091,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08519,2026-01-29,Medicare,Dr. Maria Whitfield,2889.56,0.9086,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07399,2025-11-12,Cigna,Dr. Eric Singh,2766.04,0.9085,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-10609,2026-05-23,Cigna,Dr. Eric Nguyen,16876.26,0.9085,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-09860,2026-04-08,UnitedHealth,Dr. David Fitzgerald,2584.69,0.9085,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07592,2025-11-25,BCBS,Dr. Eric Singh,2866.56,0.9078,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06549,2025-09-20,Cigna,Dr. Steven Mbeki,3010.77,0.9075,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10180,2026-05-06,Medicare,Dr. Kevin Berger,3171.18,0.9064,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09756,2026-04-15,Medicare,Dr. Michelle Kowalski,2873.3,0.9064,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11446,2026-07-08,Aetna,Dr. Eric Singh,3292.14,0.9064,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10846,2026-06-09,Medicare,Dr. Steven Marsh,2877.58,0.906,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11561,2026-07-15,BCBS,Dr. Linda Delgado,3022.39,0.906,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06216,2025-08-30,UnitedHealth,Dr. Steven Whitfield,3065.58,0.9058,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11227,2026-06-25,UnitedHealth,Dr. Eric Tanaka,2625.6,0.9058,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07891,2025-12-07,UnitedHealth,Dr. Eric Tanaka,2644.15,0.9058,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12073,2026-08-02,UnitedHealth,Dr. David Fitzgerald,11986.59,0.9058,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08365,2026-01-07,Medicare,Dr. Maria Berger,3352.39,0.9057,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10628,2026-05-19,Aetna,Dr. Steven Santos,3060.63,0.9055,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11066,2026-07-02,Medicare,Dr. Kevin Marsh,2820.46,0.9054,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11131,2026-07-02,Medicare,Dr. Michael Reyes,3029.54,0.9054,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12038,2026-08-07,UnitedHealth,Dr. Steven Mbeki,2978.96,0.905,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12062,2026-07-07,UnitedHealth,Dr. Maria Berger,3439.18,0.905,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08751,2026-02-08,Medicare,Dr. David Mbeki,3446.61,0.9049,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09126,2026-01-30,Cigna,Dr. Carlos Santos,2784.93,0.9047,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10254,2026-05-05,Medicare,Dr. Patricia Patel,2653.39,0.9045,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10992,2026-06-09,BCBS,Dr. Maria Fitzgerald,2780.68,0.9044,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12232,2026-07-10,BCBS,Dr. Eric Tanaka,3008.35,0.9037,CO-29,"Billing: appeal with proof of timely filing, otherwise write off"
+CLM-10290,2026-03-11,UnitedHealth,Dr. Michael Reyes,2710.99,0.9037,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05768,2025-08-19,BCBS,Dr. Linda Delgado,3144.95,0.9036,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05766,2025-08-18,BCBS,Dr. Linda Delgado,3327.67,0.9036,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08125,2026-01-04,UnitedHealth,Dr. Eric Tanaka,2833.41,0.9032,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06691,2025-10-13,Cigna,Dr. Linda Delgado,3028.31,0.9031,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11347,2026-07-03,Cigna,Dr. Linda Delgado,3196.15,0.9022,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06148,2025-09-04,Medicare,Dr. Linda Delgado,2655.45,0.9021,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10358,2026-05-16,Medicare,Dr. Kevin Marsh,2554.9,0.9013,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07294,2025-11-15,Medicare,Dr. David Mbeki,2721.61,0.9013,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10076,2026-05-05,Cigna,Dr. Carlos Santos,2999.39,0.9011,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09487,2026-03-22,Medicare,Dr. Kevin Reyes,2557.24,0.9009,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11110,2026-06-25,Medicare,Dr. David Mbeki,2557.87,0.9009,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08853,2026-02-12,Medicare,Dr. Steven Chen,2968.98,0.9009,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11927,2026-04-08,Cigna,Dr. Carlos Santos,3117.69,0.9008,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10605,2026-06-02,UnitedHealth,Dr. Steven Chen,4303.02,0.9006,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06679,2025-10-09,UnitedHealth,Dr. Carlos Santos,3269.13,0.9006,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08982,2026-02-28,UnitedHealth,Dr. James Reyes,2841.28,0.9006,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08445,2026-01-26,UnitedHealth,Dr. Eric Tanaka,2625.94,0.9005,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08770,2025-12-07,Medicare,Dr. Jennifer Osei,2892.32,0.9,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10441,2026-05-09,Medicare,Dr. Steven Alvarez,3285.68,0.9,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11028,2026-06-15,Medicare,Dr. Jennifer Tanaka,2625.46,0.9,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08635,2025-12-20,Medicare,Dr. Steven Alvarez,2720.8,0.9,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11148,2026-05-27,Medicare,Dr. Jennifer Tanaka,3025.49,0.9,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10545,2026-05-18,Cigna,Dr. Linda Delgado,2662.33,0.8999,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08328,2026-01-06,Medicare,Dr. Steven Patel,2799.88,0.8988,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08890,2026-02-08,Medicare,Dr. Nancy Brooks,2983.09,0.8988,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11682,2026-07-21,Medicare,Dr. Kevin Reyes,2995.34,0.8988,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09474,2026-04-02,UnitedHealth,Dr. John Iwu,2585.3,0.8987,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08935,2025-12-04,Medicare,Dr. Jennifer Tanaka,3284.2,0.8986,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12105,2026-06-14,Medicare,Dr. Jennifer Tanaka,3360.87,0.8986,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07497,2025-11-14,Medicare,Dr. Jennifer Osei,2654.83,0.8986,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09454,2026-03-12,Medicare,Dr. Brian Tanaka,3165.49,0.8986,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06677,2025-10-03,Medicare,Dr. Robert Alvarez,2919.34,0.8981,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06795,2025-10-03,BCBS,Dr. Brian Tanaka,2625.06,0.8979,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11815,2026-08-01,UnitedHealth,Dr. Eric Singh,2837.42,0.8978,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11417,2026-07-11,Aetna,Dr. David Fitzgerald,3143.57,0.8974,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11601,2026-07-31,Medicare,Dr. Angela Delgado,3355.25,0.8969,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11442,2026-07-21,Medicare,Dr. John Nguyen,3221.68,0.8968,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08711,2026-02-14,BCBS,Dr. Maria Fitzgerald,2668.83,0.8966,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06276,2025-09-17,Aetna,Dr. Robert Iwu,2894.53,0.8966,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11754,2026-08-10,Aetna,Dr. Robert Patel,3089.15,0.8966,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09189,2026-03-11,BCBS,Dr. Eric Tanaka,3290.71,0.8963,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08433,2026-01-10,Medicare,Dr. Brian Chen,2871.93,0.8962,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07576,2025-12-02,UnitedHealth,Dr. Eric Tanaka,13458.57,0.8962,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09853,2026-04-17,UnitedHealth,Dr. Brian Whitfield,3065.89,0.8962,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09425,2026-03-18,UnitedHealth,Dr. Eric Nguyen,2768.32,0.8961,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07638,2025-12-03,UnitedHealth,Dr. Laura Singh,15933.17,0.8961,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10500,2026-05-15,Cigna,Dr. Maria Whitfield,2777.01,0.8961,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08337,2026-01-08,Medicare,Dr. Linda Delgado,3158.16,0.8959,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09912,2026-04-07,Medicare,Dr. Linda Delgado,2849.58,0.8959,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10798,2026-02-11,Cigna,Dr. Maria Whitfield,2934.88,0.8954,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12054,2026-07-15,Cigna,Dr. Jennifer Tanaka,2979.62,0.8954,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08769,2026-01-31,UnitedHealth,Dr. Eric Tanaka,2819.23,0.8952,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07191,2025-10-24,UnitedHealth,Dr. Eric Singh,3190.65,0.8952,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09261,2026-02-27,Medicare,Dr. David Mbeki,2741.98,0.895,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10218,2026-04-30,Medicare,Dr. Patricia Patel,2856.8,0.895,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11523,2026-07-31,Cigna,Dr. Linda Delgado,2568.76,0.8947,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09791,2026-04-04,UnitedHealth,Dr. David Santos,3383.56,0.8942,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11690,2026-08-03,Medicare,Dr. Linda Kowalski,2931.51,0.8941,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09115,2026-03-06,BCBS,Dr. Brian Tanaka,2574.36,0.8938,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06439,2025-09-28,Aetna,Dr. Eric Nguyen,2826.55,0.8933,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06475,2025-09-28,Aetna,Dr. Eric Tanaka,14733.14,0.8933,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07892,2025-11-08,Medicare,Dr. Linda Kowalski,3264.58,0.8933,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09975,2026-04-26,Aetna,Dr. Linda Delgado,2827.79,0.8931,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10036,2026-04-24,Medicare,Dr. Patricia Berger,3246.12,0.8926,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11892,2026-07-20,Aetna,Dr. Carlos Santos,2646.09,0.8925,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-11851,2026-08-06,Medicare,Dr. Brian Chen,2550.48,0.8924,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11377,2026-07-21,Cigna,Dr. Patricia Patel,3189.08,0.8923,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07248,2025-10-31,Medicare,Dr. Maria Berger,2795.07,0.8921,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07351,2025-11-16,Medicare,Dr. Kevin Reyes,2908.32,0.892,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10208,2026-05-02,Medicare,Dr. Laura Singh,2690.59,0.8919,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06412,2025-09-25,Aetna,Dr. John Iwu,3096.61,0.8918,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06918,2025-09-14,UnitedHealth,Dr. Jennifer Osei,2736.11,0.8915,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10082,2026-05-07,Medicare,Dr. John Iwu,3214.51,0.8914,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08603,2026-01-29,Medicare,Dr. John Iwu,3368.88,0.8912,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06625,2025-10-06,Cigna,Dr. Carlos Santos,3225.18,0.8907,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07873,2025-12-07,BCBS,Dr. Jennifer Tanaka,3011.4,0.8906,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07089,2025-09-03,Medicare,Dr. Carlos Santos,3346.88,0.8906,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08392,2026-01-26,Medicare,Dr. Kevin Reyes,2655.22,0.8902,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09578,2026-04-07,Medicare,Dr. Robert Mbeki,2642.62,0.8902,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07334,2025-11-09,UnitedHealth,Dr. Michelle Chen,3255.18,0.89,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09585,2026-03-28,BCBS,Dr. John Nguyen,2877.43,0.8894,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08526,2026-01-31,BCBS,Dr. Jennifer Tanaka,2953.87,0.8893,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10262,2026-05-13,BCBS,Dr. Jennifer Osei,2740.0,0.8893,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11437,2026-07-17,UnitedHealth,Dr. Eric Tanaka,2876.04,0.8887,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08354,2025-11-21,Aetna,Dr. Robert Patel,2941.64,0.8882,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06989,2025-10-29,Medicare,Dr. Kevin Reyes,3176.23,0.888,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08382,2026-01-17,Medicare,Dr. Robert Mbeki,2670.67,0.888,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08273,2026-01-16,Medicare,Dr. David Mbeki,3297.45,0.888,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06650,2025-09-28,Medicare,Dr. Brian Tanaka,2559.76,0.888,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08072,2025-12-29,Medicare,Dr. Kevin Reyes,2691.51,0.888,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08960,2026-02-26,Medicare,Dr. Robert Mbeki,3418.74,0.888,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06731,2025-10-06,UnitedHealth,Dr. Patricia Patel,2951.5,0.8877,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08682,2026-02-03,UnitedHealth,Dr. James Whitfield,3247.94,0.8877,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07281,2025-11-09,UnitedHealth,Dr. Kevin Reyes,2960.72,0.8877,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06198,2025-09-14,Aetna,Dr. Jennifer Osei,3903.7,0.8876,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10668,2026-06-08,Aetna,Dr. Jennifer Osei,3354.86,0.8876,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07090,2025-10-21,Aetna,Dr. Jennifer Tanaka,3336.25,0.887,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07824,2025-12-06,Medicare,Dr. Patricia Berger,3097.18,0.8863,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09864,2026-04-08,Medicare,Dr. Patricia Berger,2647.51,0.8863,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06069,2025-09-06,UnitedHealth,Dr. Steven Patel,3130.51,0.8863,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11774,2026-08-07,Aetna,Dr. David Santos,3753.66,0.8853,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08976,2026-02-24,Medicare,Dr. Brian Chen,3333.97,0.8851,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10417,2026-05-23,Medicare,Dr. Steven Mbeki,2953.99,0.885,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09513,2026-03-30,Aetna,Dr. James Whitfield,3146.96,0.885,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11382,2026-07-16,UnitedHealth,Dr. Steven Kowalski,3314.64,0.8848,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07074,2025-10-17,Medicare,Dr. Carlos Whitfield,3281.55,0.8844,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09458,2026-03-29,BCBS,Dr. Steven Patel,3412.72,0.8842,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10460,2025-12-27,BCBS,Dr. Carlos Santos,3411.56,0.8838,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09978,2026-04-13,UnitedHealth,Dr. Patricia Patel,12893.82,0.8829,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10635,2026-05-18,UnitedHealth,Dr. Steven Nguyen,2747.26,0.8829,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10440,2026-05-16,UnitedHealth,Dr. James Whitfield,3165.91,0.8825,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08256,2026-01-09,UnitedHealth,Dr. Steven Chen,3155.81,0.8825,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09379,2026-03-16,UnitedHealth,Dr. Steven Patel,2822.98,0.8825,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09116,2026-03-06,Aetna,Dr. Maria Whitfield,3313.72,0.8823,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08646,2026-02-06,Aetna,Dr. Jennifer Tanaka,3026.22,0.8823,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10548,2026-06-02,Medicare,Dr. Jennifer Osei,2694.93,0.8819,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06570,2025-08-29,Cigna,Dr. Steven Mbeki,3254.32,0.8817,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10704,2026-05-23,UnitedHealth,Dr. Jennifer Osei,3128.78,0.8815,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07812,2025-12-09,Medicare,Dr. David Fitzgerald,2643.5,0.8814,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11647,2026-06-27,UnitedHealth,Dr. Michelle Kowalski,2695.99,0.8813,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10184,2026-04-30,BCBS,Dr. Robert Patel,3366.65,0.8803,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06427,2025-09-15,BCBS,Dr. Laura Fitzgerald,2980.81,0.8803,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10431,2026-05-13,Aetna,Dr. Robert Patel,2897.4,0.8803,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08760,2026-02-05,BCBS,Dr. Robert Patel,2751.6,0.8803,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07813,2025-12-21,Cigna,Dr. James Reyes,2841.39,0.88,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06925,2025-10-11,Cigna,Dr. Nancy Brooks,3324.41,0.8797,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07325,2025-11-20,BCBS,Dr. Brian Tanaka,2572.83,0.8794,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08415,2026-01-14,UnitedHealth,Dr. Eric Nguyen,2992.02,0.8792,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10344,2026-03-26,Aetna,Dr. Michelle Chen,3402.74,0.8791,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08873,2026-02-14,UnitedHealth,Dr. Laura Fitzgerald,3201.8,0.8791,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10601,2026-05-24,UnitedHealth,Dr. Angela Delgado,3403.55,0.8791,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10894,2026-06-20,UnitedHealth,Dr. Brian Whitfield,3372.3,0.879,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06901,2025-10-18,BCBS,Dr. Linda Delgado,3247.88,0.879,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06424,2025-09-24,UnitedHealth,Dr. Brian Whitfield,3202.1,0.879,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08422,2026-01-27,UnitedHealth,Dr. Kevin Reyes,3393.13,0.8782,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06090,2025-09-01,Medicare,Dr. Eric Singh,2878.61,0.878,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-12174,2026-04-01,Medicare,Dr. Patricia Berger,3240.16,0.8762,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09195,2026-03-06,Medicare,Dr. Eric Tanaka,2874.28,0.876,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10774,2026-06-06,UnitedHealth,Dr. Nancy Brooks,3373.13,0.8756,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07122,2025-11-06,BCBS,Dr. David Santos,3325.16,0.8751,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09113,2026-02-24,Cigna,Dr. Steven Santos,2961.9,0.8746,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07678,2025-12-08,Cigna,Dr. David Santos,3113.88,0.8745,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08522,2026-01-23,Medicare,Dr. Michael Reyes,3274.58,0.8745,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07068,2025-10-28,Medicare,Dr. Eric Tanaka,3075.28,0.8742,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06095,2025-08-24,BCBS,Dr. Eric Nguyen,2766.3,0.8725,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09729,2026-04-13,Aetna,Dr. Steven Patel,3322.3,0.8719,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11108,2026-03-26,UnitedHealth,Dr. Brian Whitfield,3156.87,0.8711,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10532,2026-05-15,UnitedHealth,Dr. Steven Whitfield,2911.88,0.8711,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07135,2025-10-22,UnitedHealth,Dr. Steven Marsh,17850.06,0.8711,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07937,2025-11-16,UnitedHealth,Dr. David Fitzgerald,2936.36,0.8711,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08268,2025-12-16,Cigna,Dr. Michelle Chen,3111.57,0.871,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10649,2026-04-27,Aetna,Dr. Laura Fitzgerald,3214.25,0.8708,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10962,2026-06-21,Cigna,Dr. Patricia Berger,2663.27,0.8708,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10330,2026-05-09,BCBS,Dr. Michelle Kowalski,2724.48,0.8707,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07069,2025-11-05,UnitedHealth,Dr. Laura Singh,3015.09,0.8706,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08634,2026-02-05,BCBS,Dr. Michelle Kowalski,3238.61,0.8701,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05828,2025-08-15,Aetna,Dr. Steven Nguyen,2794.28,0.8701,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09078,2026-02-21,Aetna,Dr. Kevin Reyes,3177.44,0.8695,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11258,2026-06-28,BCBS,Dr. Michelle Chen,2641.05,0.8695,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11365,2026-07-07,Cigna,Dr. Kevin Reyes,2803.19,0.8695,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09208,2026-02-27,BCBS,Dr. Steven Chen,3377.26,0.8695,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-05917,2025-08-29,Aetna,Dr. Patricia Patel,2902.99,0.8694,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08151,2025-12-25,UnitedHealth,Dr. Brian Whitfield,3037.16,0.8693,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11177,2026-07-04,Aetna,Dr. Nancy Brooks,2716.18,0.8685,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11547,2026-07-14,Aetna,Dr. Michael Reyes,3152.7,0.8681,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11881,2026-08-08,UnitedHealth,Dr. Steven Whitfield,3371.86,0.8676,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09181,2026-02-27,Medicare,Dr. James Reyes,2856.3,0.8673,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07703,2025-11-30,Medicare,Dr. Angela Osei,3377.6,0.8673,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12050,2026-06-05,Medicare,Dr. Angela Osei,3108.31,0.8673,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09584,2026-03-28,Aetna,Dr. Eric Nguyen,2699.45,0.867,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06642,2025-09-29,Aetna,Dr. Linda Kowalski,2898.97,0.867,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-05772,2025-08-21,UnitedHealth,Dr. Steven Whitfield,2866.91,0.8666,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-05993,2025-08-19,Aetna,Dr. Maria Whitfield,3049.74,0.8663,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10647,2026-05-20,Medicare,Dr. Maria Fitzgerald,3167.02,0.8655,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06750,2025-10-04,Cigna,Dr. Robert Patel,3348.79,0.8647,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07625,2025-12-06,Aetna,Dr. Michelle Kowalski,2625.57,0.8647,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08687,2026-02-02,Cigna,Dr. Maria Fitzgerald,2781.32,0.8647,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06972,2025-10-05,Medicare,Dr. Maria Berger,3052.68,0.8646,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08916,2026-01-01,Medicare,Dr. Maria Berger,3349.48,0.8646,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10566,2026-05-15,Aetna,Dr. Angela Delgado,3166.15,0.8646,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10871,2026-06-09,Cigna,Dr. Eric Tanaka,3147.39,0.8639,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11753,2026-07-25,Medicare,Dr. Robert Patel,2886.48,0.863,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10061,2026-05-06,BCBS,Dr. Robert Alvarez,3275.45,0.863,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06271,2025-08-30,Cigna,Dr. Michelle Kowalski,2733.64,0.863,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07403,2025-08-14,Medicare,Dr. Steven Kowalski,3044.54,0.863,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06847,2025-10-20,BCBS,Dr. Nancy Brooks,3025.2,0.863,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09220,2026-03-14,BCBS,Dr. Brian Chen,3344.02,0.862,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11433,2026-07-25,Aetna,Dr. Eric Singh,15414.95,0.862,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07411,2025-11-25,Aetna,Dr. Eric Singh,14078.35,0.862,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06518,2025-10-03,BCBS,Dr. Linda Santos,3317.42,0.862,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07311,2025-11-20,BCBS,Dr. John Iwu,2876.14,0.862,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06631,2025-10-02,BCBS,Dr. Robert Iwu,3202.19,0.8618,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06193,2025-09-14,UnitedHealth,Dr. Brian Whitfield,3048.48,0.8615,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08583,2026-01-21,BCBS,Dr. Eric Nguyen,3019.73,0.8611,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07698,2025-11-25,BCBS,Dr. Jennifer Osei,2973.74,0.8609,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09799,2026-04-16,BCBS,Dr. Steven Marsh,3096.16,0.8603,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09777,2026-04-02,BCBS,Dr. Michael Reyes,3301.14,0.86,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06616,2025-09-23,Aetna,Dr. Laura Singh,2582.46,0.8599,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06349,2025-09-17,UnitedHealth,Dr. Robert Mbeki,3276.52,0.8598,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10065,2026-05-05,BCBS,Dr. John Iwu,2782.9,0.8597,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07031,2025-10-24,Medicare,Dr. Robert Iwu,2874.76,0.8594,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10021,2025-12-12,Cigna,Dr. Eric Nguyen,2827.48,0.8594,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08749,2025-09-30,Cigna,Dr. Patricia Berger,3204.76,0.8592,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09488,2026-03-25,Cigna,Dr. David Fitzgerald,2787.79,0.859,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08507,2026-01-20,Cigna,Dr. Brian Whitfield,14059.05,0.859,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07203,2025-11-03,Cigna,Dr. Brian Whitfield,16533.43,0.859,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06572,2025-09-29,Medicare,Dr. Michelle Chen,3391.96,0.8587,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09347,2026-03-15,Aetna,Dr. Maria Fitzgerald,3255.47,0.8587,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09256,2026-03-13,BCBS,Dr. Laura Singh,2803.3,0.8583,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11395,2026-07-18,Aetna,Dr. Eric Tanaka,3319.08,0.8583,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11625,2026-08-02,BCBS,Dr. Eric Tanaka,12132.46,0.8583,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06094,2025-08-30,Medicare,Dr. James Whitfield,3271.46,0.8581,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06252,2025-09-07,Medicare,Dr. Kevin Reyes,3106.31,0.8581,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09926,2026-04-28,Cigna,Dr. Eric Nguyen,3275.79,0.858,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06871,2025-10-24,Cigna,Dr. Laura Singh,3037.85,0.858,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09427,2026-03-30,Cigna,Dr. Eric Nguyen,3006.88,0.858,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08707,2026-01-25,UnitedHealth,Dr. Eric Tanaka,2611.76,0.8579,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-06658,2025-10-05,BCBS,Dr. Carlos Santos,3285.56,0.8577,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10756,2026-06-05,Cigna,Dr. Carlos Santos,2793.5,0.8574,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09182,2026-03-06,Cigna,Dr. Jennifer Tanaka,2777.77,0.8573,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05826,2025-08-16,Cigna,Dr. Jennifer Tanaka,2981.99,0.8573,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08308,2026-01-03,Aetna,Dr. Michelle Kowalski,2625.21,0.8571,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06774,2025-10-09,UnitedHealth,Dr. Eric Singh,3285.52,0.857,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06497,2025-09-27,BCBS,Dr. Linda Santos,2993.84,0.8566,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07513,2025-10-08,UnitedHealth,Dr. Eric Singh,18459.1,0.8561,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11876,2026-08-08,Medicare,Dr. Kevin Reyes,2643.69,0.8553,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06741,2025-10-12,Cigna,Dr. Steven Patel,2757.98,0.8552,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08923,2026-02-09,BCBS,Dr. Kevin Berger,3242.74,0.8543,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06316,2025-09-08,Medicare,Dr. Nancy Brooks,2609.82,0.8542,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11475,2026-07-23,BCBS,Dr. David Fitzgerald,3334.05,0.8532,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11904,2026-04-25,BCBS,Dr. Eric Nguyen,2921.99,0.8531,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08538,2025-09-14,BCBS,Dr. Linda Santos,2702.49,0.8531,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11843,2026-08-12,Medicare,Dr. Eric Singh,2870.82,0.8528,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09355,2026-03-22,BCBS,Dr. Kevin Berger,2712.23,0.8527,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07568,2025-11-17,Cigna,Dr. Linda Kowalski,2635.25,0.8521,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07079,2025-09-24,Cigna,Dr. Laura Singh,3264.48,0.8521,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08309,2026-01-03,Medicare,Dr. Eric Singh,3395.89,0.8517,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11457,2026-07-23,Cigna,Dr. John Iwu,3133.05,0.8516,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05987,2025-08-17,Medicare,Dr. Robert Iwu,3355.5,0.8516,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10552,2026-05-14,BCBS,Dr. John Iwu,2626.14,0.8513,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08452,2026-01-11,BCBS,Dr. Laura Singh,2650.34,0.8513,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06977,2025-10-12,Aetna,Dr. Eric Nguyen,2680.41,0.8513,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11009,2026-02-20,Aetna,Dr. Linda Kowalski,3277.1,0.8513,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09162,2026-03-02,BCBS,Dr. Jennifer Osei,3416.93,0.851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08126,2026-01-06,BCBS,Dr. Eric Singh,13499.3,0.8507,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09920,2026-04-21,UnitedHealth,Dr. Patricia Patel,2866.8,0.8507,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12019,2026-06-22,Medicare,Dr. Robert Mbeki,3181.98,0.8501,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08351,2025-09-18,Medicare,Dr. Kevin Reyes,2950.05,0.8501,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09087,2026-03-09,BCBS,Dr. Steven Chen,3362.84,0.8501,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09153,2026-03-13,BCBS,Dr. Kevin Reyes,3378.86,0.8501,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07586,2025-12-01,Cigna,Dr. Patricia Patel,2748.3,0.85,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09366,2026-03-20,BCBS,Dr. Steven Patel,3367.5,0.8488,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06248,2025-09-02,Cigna,Dr. Michelle Chen,3433.14,0.8488,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08957,2026-03-03,BCBS,Dr. David Fitzgerald,3428.44,0.8472,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07464,2025-11-30,BCBS,Dr. Brian Whitfield,3366.16,0.8472,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09622,2026-04-08,Aetna,Dr. Steven Whitfield,2636.83,0.8472,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06460,2025-09-27,BCBS,Dr. Michelle Kowalski,14573.84,0.8472,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05708,2025-08-18,Medicare,Dr. Eric Singh,2606.62,0.847,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06161,2025-08-25,BCBS,Dr. Laura Singh,13207.71,0.8456,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09245,2026-03-14,Cigna,Dr. Linda Kowalski,2679.75,0.8455,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08138,2025-12-27,BCBS,Dr. Brian Tanaka,2808.15,0.8454,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07687,2025-10-17,BCBS,Dr. Steven Kowalski,3118.59,0.8454,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10075,2026-04-22,Aetna,Dr. Eric Nguyen,16823.84,0.845,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08576,2026-02-02,BCBS,Dr. Linda Kowalski,3176.69,0.845,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09441,2026-03-22,Aetna,Dr. Michelle Kowalski,2845.43,0.8443,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10206,2026-05-01,Aetna,Dr. Michelle Kowalski,2704.72,0.8443,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08284,2026-01-20,Cigna,Dr. David Fitzgerald,3411.64,0.8429,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09565,2025-11-19,Aetna,Dr. Robert Mbeki,3154.89,0.8427,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11251,2026-03-05,BCBS,Dr. Brian Whitfield,3026.3,0.8424,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07605,2025-09-15,Medicare,Dr. Linda Kowalski,2735.72,0.8416,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06723,2025-10-01,Medicare,Dr. Steven Whitfield,2907.79,0.8416,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11047,2026-07-02,BCBS,Dr. Robert Iwu,2622.81,0.8415,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09766,2026-04-16,UnitedHealth,Dr. Nancy Brooks,2552.4,0.8414,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10241,2026-05-11,Cigna,Dr. Steven Kowalski,3002.95,0.8413,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10529,2026-05-31,Cigna,Dr. Patricia Berger,3380.82,0.8413,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06951,2025-10-16,BCBS,Dr. Eric Nguyen,3053.54,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09019,2026-02-20,Aetna,Dr. Eric Singh,2566.13,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06268,2025-09-10,BCBS,Dr. Eric Tanaka,3153.53,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10020,2026-04-23,BCBS,Dr. Eric Nguyen,3164.69,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08823,2026-02-10,Aetna,Dr. Eric Singh,3307.46,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06070,2025-08-28,Aetna,Dr. Laura Singh,3020.47,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08732,2026-02-03,BCBS,Dr. Eric Singh,2877.73,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05980,2025-08-21,BCBS,Dr. Eric Nguyen,2572.73,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11076,2026-06-22,Aetna,Dr. Eric Nguyen,3320.5,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06965,2025-10-22,BCBS,Dr. Eric Singh,3050.18,0.8412,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07115,2025-10-22,Aetna,Dr. Eric Nguyen,3352.38,0.8408,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07970,2025-12-12,Cigna,Dr. Karen Marsh,3330.78,0.8407,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07885,2025-12-06,Cigna,Dr. Robert Mbeki,3175.99,0.8407,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11215,2026-07-07,Medicare,Dr. John Whitfield,2608.13,0.8406,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11120,2026-07-04,Medicare,Dr. Steven Patel,2914.85,0.8406,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09993,2026-04-16,Aetna,Dr. Nancy Brooks,3442.16,0.8403,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11271,2026-07-01,UnitedHealth,Dr. Maria Berger,3195.76,0.8402,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08042,2025-12-19,BCBS,Dr. Jennifer Osei,2648.23,0.8399,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06466,2025-09-15,Cigna,Dr. Michelle Kowalski,18745.7,0.8398,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06797,2025-09-18,UnitedHealth,Dr. Nancy Brooks,2794.99,0.8394,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11150,2026-06-24,UnitedHealth,Dr. Steven Alvarez,2820.43,0.8394,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06489,2025-09-27,BCBS,Dr. Eric Tanaka,3208.95,0.8388,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07160,2025-11-04,Cigna,Dr. Jennifer Berger,3330.27,0.838,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09203,2026-03-13,BCBS,Dr. David Mbeki,3135.45,0.8371,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09218,2026-03-13,BCBS,Dr. Steven Nguyen,2934.61,0.8371,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11999,2026-05-02,BCBS,Dr. Steven Whitfield,3401.94,0.8369,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06958,2025-10-25,BCBS,Dr. Robert Mbeki,2855.32,0.8367,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08361,2026-01-24,Aetna,Dr. Eric Tanaka,3329.39,0.8365,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08476,2026-01-13,Aetna,Dr. Linda Kowalski,3263.31,0.8364,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11840,2026-07-31,UnitedHealth,Dr. Maria Berger,2982.9,0.8363,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11730,2026-07-24,UnitedHealth,Dr. Maria Berger,2958.64,0.8363,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06954,2025-08-21,UnitedHealth,Dr. Maria Berger,3279.19,0.8363,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07515,2025-12-02,Aetna,Dr. Robert Iwu,3415.61,0.8363,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08077,2026-01-06,Aetna,Dr. Robert Iwu,2976.11,0.8363,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11611,2026-07-22,Medicare,Dr. Steven Whitfield,2879.79,0.8361,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09545,2026-03-20,Medicare,Dr. David Fitzgerald,3312.28,0.8361,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08015,2026-01-03,BCBS,Dr. David Fitzgerald,2685.12,0.8361,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08739,2026-02-01,UnitedHealth,Dr. John Iwu,2734.98,0.8359,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11361,2026-07-07,UnitedHealth,Dr. John Nguyen,3108.14,0.8359,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10275,2026-05-07,Aetna,Dr. Brian Tanaka,12909.83,0.8357,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09506,2026-04-02,Aetna,Dr. Steven Nguyen,3332.42,0.8348,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11979,2026-07-09,UnitedHealth,Dr. Michael Reyes,3444.6,0.8343,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09073,2025-12-16,BCBS,Dr. Steven Chen,3390.9,0.8337,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09605,2026-03-21,BCBS,Dr. Steven Chen,2557.14,0.8337,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09476,2026-03-17,Cigna,Dr. John Whitfield,2958.58,0.8336,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08814,2026-02-15,BCBS,Dr. Kevin Berger,3129.82,0.8335,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09568,2026-04-01,Aetna,Dr. Kevin Berger,2654.22,0.8335,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10428,2026-05-20,Aetna,Dr. Eric Tanaka,2959.87,0.8324,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08045,2025-12-30,Cigna,Dr. Brian Chen,3369.04,0.8314,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08581,2026-01-27,Aetna,Dr. Brian Whitfield,3275.32,0.8306,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09715,2026-04-05,Aetna,Dr. Laura Singh,3197.81,0.8306,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06004,2025-08-31,Aetna,Dr. Steven Alvarez,2648.18,0.8304,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11070,2026-07-02,BCBS,Dr. David Santos,2701.61,0.8301,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06566,2025-10-06,BCBS,Dr. Robert Mbeki,2578.56,0.8301,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11139,2026-04-28,Aetna,Dr. Linda Santos,2669.72,0.8299,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08815,2026-02-06,Aetna,Dr. Steven Alvarez,2699.82,0.8298,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09812,2025-12-15,Aetna,Dr. Nancy Brooks,3375.55,0.8298,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06279,2025-09-13,BCBS,Dr. Laura Singh,2906.83,0.8295,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09672,2026-04-07,Aetna,Dr. Linda Kowalski,3285.86,0.8295,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10845,2026-06-15,Aetna,Dr. Linda Kowalski,3346.14,0.8295,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06024,2025-08-30,Aetna,Dr. Laura Singh,2859.46,0.8293,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12132,2026-08-02,Aetna,Dr. Maria Fitzgerald,3132.46,0.8291,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08621,2026-02-05,Aetna,Dr. Steven Kowalski,3219.58,0.8291,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10614,2026-04-18,Aetna,Dr. Steven Mbeki,2894.97,0.8289,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06312,2025-09-16,BCBS,Dr. Michelle Kowalski,3054.09,0.8289,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09279,2026-02-03,BCBS,Dr. Jennifer Tanaka,3234.31,0.8289,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09405,2025-12-29,Aetna,Dr. Jennifer Tanaka,3044.42,0.8289,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06842,2025-10-21,Cigna,Dr. Steven Patel,3183.14,0.8287,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10658,2026-06-03,Aetna,Dr. Carlos Whitfield,3121.57,0.8275,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06018,2025-08-30,Aetna,Dr. Nancy Brooks,3398.94,0.8275,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09949,2026-04-24,Aetna,Dr. Robert Mbeki,3020.07,0.8275,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11059,2026-07-01,UnitedHealth,Dr. Kevin Reyes,2851.03,0.8274,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09035,2025-12-26,Aetna,Dr. James Reyes,2583.03,0.8274,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11576,2026-08-02,BCBS,Dr. Patricia Patel,3123.95,0.8268,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05787,2025-08-18,BCBS,Dr. Robert Alvarez,2859.56,0.8268,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06250,2025-09-15,Aetna,Dr. Kevin Berger,2993.01,0.8268,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07620,2025-12-05,Aetna,Dr. Nancy Brooks,2965.39,0.8267,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10902,2026-06-17,BCBS,Dr. Steven Whitfield,3141.82,0.8267,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11619,2026-06-07,Cigna,Dr. Robert Alvarez,3116.19,0.8262,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08894,2026-02-25,BCBS,Dr. Michelle Kowalski,3302.7,0.8261,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11844,2026-08-10,Medicare,Dr. David Fitzgerald,2813.78,0.8258,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07654,2025-12-03,Medicare,Dr. Steven Marsh,3382.97,0.8258,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10473,2026-05-12,BCBS,Dr. Kevin Reyes,2824.87,0.8256,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08402,2026-01-06,BCBS,Dr. Eric Singh,2831.47,0.8252,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09197,2026-03-02,BCBS,Dr. Brian Whitfield,3313.61,0.8248,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11088,2026-06-26,BCBS,Dr. David Fitzgerald,2981.37,0.8248,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07050,2025-10-26,BCBS,Dr. Michelle Kowalski,11734.14,0.8248,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09989,2026-04-23,BCBS,Dr. Steven Whitfield,2860.97,0.8248,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08205,2026-01-09,BCBS,Dr. Steven Mbeki,3193.95,0.8244,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07835,2025-12-18,BCBS,Dr. Jennifer Tanaka,3148.99,0.8244,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08642,2026-02-09,Aetna,Dr. Steven Patel,3260.74,0.8241,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07707,2025-12-13,UnitedHealth,Dr. Jennifer Osei,2928.57,0.8235,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07104,2025-11-05,Aetna,Dr. Eric Nguyen,3311.27,0.8228,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09042,2026-03-06,BCBS,Dr. John Iwu,2561.48,0.8228,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10420,2026-05-20,Aetna,Dr. Patricia Patel,3401.34,0.8224,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12098,2026-06-18,BCBS,Dr. Eric Singh,3057.29,0.822,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11706,2026-07-25,BCBS,Dr. Nancy Brooks,2991.12,0.8218,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09656,2026-03-26,BCBS,Dr. Steven Patel,2886.48,0.8218,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11136,2026-03-16,UnitedHealth,Dr. Maria Whitfield,2669.48,0.821,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07679,2025-11-24,Cigna,Dr. Nancy Brooks,2941.0,0.8202,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10465,2026-04-05,Cigna,Dr. Carlos Whitfield,16006.93,0.8202,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11651,2026-05-30,Cigna,Dr. James Whitfield,3350.66,0.8202,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05928,2025-08-17,BCBS,Dr. Nancy Brooks,2564.97,0.8202,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10968,2026-05-12,UnitedHealth,Dr. Nancy Brooks,2832.8,0.8201,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08173,2025-09-05,Aetna,Dr. Eric Nguyen,3396.48,0.8188,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10574,2026-05-21,Aetna,Dr. Michelle Kowalski,2796.02,0.8186,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06086,2025-08-21,BCBS,Dr. Brian Whitfield,2644.05,0.8183,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06411,2025-09-09,BCBS,Dr. Steven Whitfield,2767.68,0.8183,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06757,2025-10-01,BCBS,Dr. Steven Whitfield,2990.08,0.8183,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10709,2026-06-06,BCBS,Dr. Eric Singh,2915.34,0.8183,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11169,2026-02-11,BCBS,Dr. Brian Tanaka,2664.81,0.8182,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11917,2026-05-26,Aetna,Dr. Patricia Patel,3157.01,0.8178,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08919,2026-02-24,BCBS,Dr. Jennifer Tanaka,3230.71,0.8174,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06503,2025-09-30,Aetna,Dr. Jennifer Tanaka,2898.96,0.8174,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10416,2026-05-25,BCBS,Dr. Jennifer Tanaka,2648.09,0.8174,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10079,2026-04-21,BCBS,Dr. Laura Singh,2745.72,0.8168,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08738,2026-02-11,BCBS,Dr. Robert Mbeki,2669.48,0.8163,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06710,2025-10-09,Aetna,Dr. Kevin Reyes,2665.32,0.8163,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11140,2026-06-18,Cigna,Dr. Laura Singh,3048.88,0.8161,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11487,2026-07-26,Aetna,Dr. Nancy Brooks,2617.49,0.8154,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09125,2026-03-09,Aetna,Dr. James Whitfield,2756.2,0.8154,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09832,2026-04-03,Aetna,Dr. Brian Whitfield,3109.51,0.8151,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10538,2026-01-22,BCBS,Dr. Robert Mbeki,3322.87,0.8138,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08049,2025-12-27,BCBS,Dr. Eric Tanaka,3377.35,0.8136,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09097,2026-02-24,Aetna,Dr. Linda Kowalski,2770.64,0.8134,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08323,2026-01-07,BCBS,Dr. Steven Mbeki,3154.14,0.8124,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09673,2026-03-26,Aetna,Dr. Eric Tanaka,2937.42,0.8122,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06939,2025-10-11,BCBS,Dr. David Fitzgerald,2658.94,0.8121,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08241,2025-12-31,BCBS,Dr. David Fitzgerald,15268.56,0.8121,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10486,2026-05-25,Aetna,Dr. Steven Whitfield,3387.64,0.8118,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10489,2026-05-25,Aetna,Dr. Steven Marsh,3437.26,0.8118,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11448,2026-07-08,Cigna,Dr. David Fitzgerald,3361.09,0.8118,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-10641,2026-06-07,Aetna,Dr. Laura Singh,3336.85,0.8111,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11635,2026-07-22,BCBS,Dr. Laura Singh,3296.34,0.8106,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08423,2026-01-12,BCBS,Dr. Linda Santos,3016.99,0.8106,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08966,2026-02-15,Aetna,Dr. Steven Whitfield,3034.8,0.8106,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08498,2025-11-24,Cigna,Dr. Steven Whitfield,2822.6,0.8099,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10760,2025-12-11,Medicare,Dr. Eric Tanaka,2624.05,0.8095,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06915,2025-10-24,Aetna,Dr. Patricia Patel,3352.08,0.8092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09489,2026-04-03,BCBS,Dr. Robert Mbeki,3405.41,0.8092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08909,2026-02-25,Aetna,Dr. Kevin Reyes,2884.06,0.8092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11578,2026-08-02,Aetna,Dr. James Whitfield,2925.38,0.8092,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11687,2026-06-14,BCBS,Dr. Steven Whitfield,2637.12,0.8089,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07329,2025-10-30,BCBS,Dr. David Fitzgerald,2815.4,0.8089,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08940,2026-02-10,Aetna,Dr. Brian Whitfield,3189.07,0.8089,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06584,2025-09-24,BCBS,Dr. Angela Osei,3087.48,0.8081,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11021,2026-05-26,Aetna,Dr. Michelle Kowalski,3002.98,0.8066,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11888,2026-05-01,BCBS,Dr. John Nguyen,3397.94,0.8063,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07990,2025-12-24,BCBS,Dr. Patricia Berger,2810.52,0.8053,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09415,2026-03-13,Aetna,Dr. Steven Alvarez,2866.68,0.8052,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09811,2026-04-18,BCBS,Dr. Brian Chen,3123.32,0.8048,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09659,2026-04-08,Aetna,Dr. David Fitzgerald,2551.57,0.8045,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11808,2026-08-07,BCBS,Dr. Maria Berger,3247.25,0.8044,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05961,2025-08-14,Aetna,Dr. Carlos Whitfield,2935.33,0.8042,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10194,2025-12-01,UnitedHealth,Dr. Steven Whitfield,2663.98,0.8042,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-07126,2025-10-21,BCBS,Dr. Steven Mbeki,3343.06,0.8042,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08555,2026-01-19,BCBS,Dr. Robert Mbeki,2637.4,0.8032,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11060,2026-03-17,Medicare,Dr. Robert Iwu,2978.99,0.8029,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06337,2025-09-06,Medicare,Dr. Robert Patel,2628.08,0.8029,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11822,2026-04-18,Medicare,Dr. John Nguyen,3408.95,0.8029,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09626,2025-12-19,Medicare,Dr. Robert Patel,2630.85,0.8029,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10183,2026-04-27,Aetna,Dr. Eric Tanaka,2743.4,0.8026,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08778,2026-02-05,Aetna,Dr. Linda Santos,3179.01,0.8026,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11645,2026-07-28,UnitedHealth,Dr. Kevin Berger,2913.25,0.8022,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09915,2026-04-16,UnitedHealth,Dr. Nancy Brooks,3379.11,0.8022,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12158,2026-04-24,Medicare,Dr. David Fitzgerald,2811.57,0.8019,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06775,2025-10-13,BCBS,Dr. John Nguyen,2894.52,0.8018,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08847,2025-12-08,UnitedHealth,Dr. Steven Patel,2554.62,0.8017,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05881,2025-08-19,Cigna,Dr. Eric Tanaka,3179.85,0.8016,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07780,2025-12-11,Cigna,Dr. Linda Kowalski,2610.18,0.8016,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10919,2026-06-12,Cigna,Dr. John Iwu,3271.14,0.8016,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08348,2026-01-11,Cigna,Dr. Eric Nguyen,2725.47,0.8016,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06801,2025-10-07,UnitedHealth,Dr. Robert Mbeki,3036.07,0.8016,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08057,2025-12-26,Cigna,Dr. Robert Iwu,3088.02,0.8014,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07853,2025-12-14,UnitedHealth,Dr. Steven Mbeki,3062.47,0.8013,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10472,2026-03-20,BCBS,Dr. Nancy Brooks,3366.02,0.8008,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10011,2026-05-01,UnitedHealth,Dr. Maria Berger,3170.46,0.8008,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05689,2025-08-17,UnitedHealth,Dr. Kevin Marsh,2590.29,0.8002,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10688,2026-05-28,UnitedHealth,Dr. John Iwu,3310.36,0.7972,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06307,2025-09-01,Aetna,Dr. Linda Kowalski,2745.77,0.797,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09164,2026-02-23,Aetna,Dr. Eric Tanaka,2730.6,0.797,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06850,2025-10-08,UnitedHealth,Dr. James Whitfield,2986.14,0.7968,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09503,2026-03-20,UnitedHealth,Dr. Steven Patel,3056.32,0.7968,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06630,2025-09-24,UnitedHealth,Dr. James Whitfield,3138.42,0.7968,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09351,2026-03-07,UnitedHealth,Dr. David Fitzgerald,3381.61,0.7967,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09977,2026-04-13,UnitedHealth,Dr. Laura Fitzgerald,3167.47,0.7966,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09089,2026-03-07,Cigna,Dr. Michelle Kowalski,14995.65,0.7963,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06639,2025-09-26,BCBS,Dr. David Fitzgerald,2897.62,0.796,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08833,2026-02-15,Cigna,Dr. Steven Nguyen,3271.9,0.7935,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07706,2025-12-08,BCBS,Dr. Eric Singh,2575.65,0.7934,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05810,2025-08-14,BCBS,Dr. Maria Fitzgerald,2713.81,0.7932,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09742,2026-04-16,Medicare,Dr. Jennifer Osei,2711.08,0.7926,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07975,2025-12-31,Medicare,Dr. Maria Whitfield,3017.68,0.7926,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06146,2025-09-10,Cigna,Dr. Eric Singh,3407.13,0.7925,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07689,2025-12-13,Cigna,Dr. Angela Delgado,2709.21,0.7925,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08184,2026-01-11,Cigna,Dr. Laura Singh,3320.72,0.7925,CO-197,Authorization team: request retro-authorization or appeal
+CLM-12150,2026-07-15,Aetna,Dr. Michelle Kowalski,3056.56,0.7924,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10168,2026-04-23,BCBS,Dr. Robert Patel,2975.36,0.7922,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10540,2026-05-20,BCBS,Dr. Patricia Patel,2591.98,0.7919,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10770,2026-06-04,Cigna,Dr. Steven Mbeki,3396.83,0.7917,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10544,2026-05-18,UnitedHealth,Dr. John Nguyen,2919.06,0.7916,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08512,2026-01-29,BCBS,Dr. Kevin Berger,2697.27,0.7915,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09979,2026-04-29,BCBS,Dr. Steven Alvarez,3314.26,0.7915,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06936,2025-10-22,BCBS,Dr. Steven Alvarez,3098.86,0.7911,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12114,2026-05-25,UnitedHealth,Dr. Maria Fitzgerald,2770.72,0.7902,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08169,2026-01-10,Cigna,Dr. Kevin Berger,2853.01,0.7899,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11340,2026-07-10,UnitedHealth,Dr. James Whitfield,2655.63,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06937,2025-10-16,UnitedHealth,Dr. Patricia Patel,2585.47,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06380,2025-09-16,UnitedHealth,Dr. Patricia Patel,2831.21,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09137,2026-02-26,UnitedHealth,Dr. Nancy Brooks,2757.46,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08102,2026-01-07,UnitedHealth,Dr. Eric Nguyen,3201.59,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06943,2025-10-15,BCBS,Dr. Kevin Reyes,2881.72,0.7896,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10746,2026-06-07,UnitedHealth,Dr. Kevin Reyes,3105.28,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06071,2025-08-25,UnitedHealth,Dr. David Santos,2750.57,0.7896,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09109,2026-02-27,BCBS,Dr. Carlos Whitfield,2662.66,0.7895,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-11090,2026-06-26,BCBS,Dr. Steven Nguyen,2959.81,0.7895,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-08037,2025-12-26,Aetna,Dr. Michelle Chen,3368.65,0.7895,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10134,2026-05-02,Aetna,Dr. James Whitfield,2754.15,0.7878,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-07333,2025-11-02,UnitedHealth,Dr. Robert Patel,2932.6,0.7869,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09157,2026-02-27,Cigna,Dr. Brian Whitfield,2582.25,0.7866,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10109,2026-04-21,Aetna,Dr. David Fitzgerald,16345.07,0.7864,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-09524,2026-03-19,BCBS,Dr. James Whitfield,3277.18,0.7862,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10995,2026-06-13,BCBS,Dr. Kevin Reyes,2979.67,0.7862,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09946,2026-04-28,Cigna,Dr. Kevin Berger,3185.42,0.7857,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08166,2026-01-10,Cigna,Dr. Maria Berger,2902.86,0.7857,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06770,2025-10-13,Cigna,Dr. Maria Whitfield,2564.5,0.7852,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06716,2025-10-03,BCBS,Dr. Kevin Reyes,2929.44,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10627,2026-05-27,BCBS,Dr. Kevin Reyes,2593.36,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11488,2026-07-18,BCBS,Dr. Robert Mbeki,3118.69,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11680,2026-07-30,BCBS,Dr. David Mbeki,3168.11,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06990,2025-10-23,BCBS,Dr. Steven Chen,3198.79,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11067,2026-06-24,BCBS,Dr. David Mbeki,2759.34,0.7851,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10511,2026-05-12,Aetna,Dr. David Fitzgerald,3305.31,0.7829,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10505,2026-05-26,Cigna,Dr. Steven Alvarez,2566.26,0.7828,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10643,2026-05-26,Cigna,Dr. Michelle Kowalski,3214.99,0.7821,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06458,2025-09-13,Aetna,Dr. Steven Whitfield,17492.94,0.781,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08176,2026-01-09,Cigna,Dr. Eric Tanaka,2879.12,0.7809,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09892,2026-04-16,Cigna,Dr. Nancy Brooks,3213.37,0.7809,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10100,2026-04-29,UnitedHealth,Dr. Steven Alvarez,3245.34,0.7808,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07479,2025-11-17,BCBS,Dr. Eric Tanaka,3443.81,0.7804,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10616,2026-03-19,Cigna,Dr. Steven Mbeki,2775.16,0.7801,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08501,2026-01-16,Aetna,Dr. Patricia Berger,2628.37,0.7799,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11284,2026-03-08,UnitedHealth,Dr. Robert Patel,3197.14,0.7795,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07324,2025-11-19,Cigna,Dr. Eric Tanaka,2863.81,0.7794,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08214,2026-01-11,Cigna,Dr. Steven Whitfield,3256.73,0.7794,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10357,2026-05-20,Cigna,Dr. Eric Tanaka,3104.1,0.7794,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11356,2026-07-03,Aetna,Dr. James Whitfield,2709.8,0.7792,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09490,2025-12-19,Aetna,Dr. John Nguyen,3056.64,0.7787,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08759,2026-01-28,BCBS,Dr. Patricia Berger,3346.93,0.7787,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09419,2026-02-26,Aetna,Dr. Patricia Berger,3420.12,0.7787,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11839,2026-07-31,BCBS,Dr. Steven Whitfield,3076.05,0.7773,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07782,2025-12-14,Aetna,Dr. Kevin Berger,2567.81,0.776,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09086,2026-03-01,Aetna,Dr. Steven Alvarez,3431.91,0.7757,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10891,2026-03-22,BCBS,Dr. David Mbeki,2774.11,0.7756,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09921,2026-04-04,Aetna,Dr. Patricia Patel,3043.0,0.7756,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06437,2025-09-09,Aetna,Dr. Nancy Brooks,2863.93,0.7756,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06756,2025-10-13,Cigna,Dr. Angela Delgado,3381.08,0.7753,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09443,2026-03-14,Cigna,Dr. Eric Nguyen,3319.0,0.774,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07779,2025-12-02,Cigna,Dr. John Iwu,3354.39,0.774,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08719,2026-02-04,Aetna,Dr. Eric Tanaka,2625.57,0.7738,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-06498,2025-09-23,Aetna,Dr. Laura Singh,2701.24,0.7738,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11722,2026-08-03,Aetna,Dr. Eric Nguyen,15964.29,0.7738,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-11358,2026-07-08,Aetna,Dr. Robert Iwu,2788.01,0.7736,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-10900,2026-06-20,Cigna,Dr. Steven Whitfield,3024.31,0.7723,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08035,2026-01-01,Cigna,Dr. Steven Whitfield,3413.85,0.7723,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11331,2026-07-19,Cigna,Dr. David Fitzgerald,2965.25,0.7723,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05805,2025-08-18,BCBS,Dr. Patricia Berger,3247.48,0.7666,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10559,2026-05-19,BCBS,Dr. David Mbeki,3232.65,0.7664,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06736,2025-10-13,Cigna,Dr. Kevin Reyes,3433.73,0.765,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09874,2026-04-14,Aetna,Dr. Steven Nguyen,3094.07,0.7649,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-05830,2025-08-15,Aetna,Dr. Steven Nguyen,3336.24,0.7649,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-12211,2026-06-30,Medicare,Dr. Linda Kowalski,3005.76,0.7629,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07571,2025-11-20,Cigna,Dr. Linda Kowalski,2552.35,0.761,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10800,2026-06-08,Aetna,Dr. Jennifer Tanaka,3214.66,0.7597,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08805,2026-02-08,BCBS,Dr. Michelle Kowalski,2908.81,0.7593,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07521,2025-11-29,BCBS,Dr. John Nguyen,2975.27,0.758,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07259,2025-10-27,Cigna,Dr. Kevin Berger,3081.16,0.758,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08725,2026-02-06,Medicare,Dr. Eric Tanaka,2919.66,0.7577,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09313,2026-03-12,Medicare,Dr. Eric Nguyen,2895.55,0.7577,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11885,2026-08-14,Aetna,Dr. David Santos,3145.02,0.7575,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08070,2025-12-30,BCBS,Dr. Steven Patel,3399.4,0.7557,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05795,2025-08-15,UnitedHealth,Dr. Robert Patel,3335.7,0.7556,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10397,2026-05-19,Cigna,Dr. Robert Patel,3342.4,0.7552,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10436,2026-05-22,Cigna,Dr. Robert Iwu,3286.19,0.7552,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09549,2026-03-24,Aetna,Dr. John Nguyen,2847.07,0.7551,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11549,2026-07-20,Aetna,Dr. Linda Kowalski,2763.08,0.7551,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07405,2025-11-16,BCBS,Dr. Robert Alvarez,3413.33,0.7533,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06833,2025-10-09,Aetna,Dr. Kevin Berger,2587.27,0.7533,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-07672,2025-11-30,Aetna,Dr. Robert Alvarez,2636.3,0.7533,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06217,2025-08-29,Medicare,Dr. Michelle Kowalski,3118.47,0.7502,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09852,2026-04-22,Medicare,Dr. Patricia Patel,3378.92,0.7499,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10905,2026-06-09,Aetna,Dr. Kevin Reyes,2981.58,0.7495,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08944,2026-02-20,Medicare,Dr. Eric Tanaka,3269.82,0.7475,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08275,2026-01-11,Medicare,Dr. Eric Singh,2850.19,0.7475,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07615,2025-12-06,Medicare,Dr. Laura Singh,3185.8,0.7475,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09620,2026-03-21,Medicare,Dr. Angela Delgado,3144.68,0.7458,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08081,2025-12-23,Medicare,Dr. Laura Singh,2886.93,0.7458,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11225,2026-06-28,Medicare,Dr. Eric Nguyen,2763.68,0.7458,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06737,2025-09-29,Medicare,Dr. Eric Nguyen,15280.53,0.7458,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06379,2025-09-15,UnitedHealth,Dr. Patricia Berger,2646.85,0.7456,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08958,2026-02-21,UnitedHealth,Dr. Steven Kowalski,2951.7,0.7456,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08146,2025-12-28,UnitedHealth,Dr. Robert Patel,2796.63,0.7456,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08777,2026-02-07,Medicare,Dr. Carlos Santos,2608.16,0.7437,CO-18,Billing: confirm it is a duplicate and void it (no resubmission)
+CLM-06613,2025-09-28,Medicare,Dr. Steven Whitfield,2637.09,0.7431,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10920,2026-06-13,BCBS,Dr. Eric Tanaka,2940.46,0.7404,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09781,2026-04-10,Aetna,Dr. James Whitfield,2857.89,0.7385,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10280,2026-05-06,Aetna,Dr. Patricia Patel,2914.09,0.7385,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11720,2026-08-06,Cigna,Dr. Patricia Berger,2588.1,0.7379,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07674,2025-12-11,Medicare,Dr. Michelle Kowalski,3112.55,0.7362,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08153,2026-01-04,Medicare,Dr. Michelle Kowalski,3152.12,0.7362,CO-197,Authorization team: request retro-authorization or appeal
+CLM-05892,2025-08-21,BCBS,Dr. Steven Mbeki,2910.36,0.7361,CO-16,Front desk / billing: add the missing field and resubmit
+CLM-09935,2026-04-18,Medicare,Dr. Brian Whitfield,2618.65,0.7352,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11063,2026-06-19,Aetna,Dr. Nancy Brooks,3341.31,0.7351,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-12070,2026-07-27,Cigna,Dr. Carlos Santos,2908.46,0.7344,CO-11,"Coding review: correct ICD/CPT pairing or add documentation, then resubmit"
+CLM-08685,2025-11-23,Cigna,Dr. Kevin Berger,2897.1,0.7333,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08409,2026-01-19,BCBS,Dr. Brian Chen,2957.54,0.7325,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09882,2026-04-08,Cigna,Dr. Steven Chen,3329.72,0.7322,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-06743,2025-10-02,Medicare,Dr. Eric Singh,2887.26,0.7308,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09867,2026-04-10,Medicare,Dr. Eric Tanaka,3373.36,0.7308,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07962,2025-12-18,BCBS,Dr. James Whitfield,3237.44,0.7306,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-10572,2026-05-24,BCBS,Dr. James Whitfield,2867.97,0.7306,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08779,2026-02-12,Aetna,Dr. Robert Mbeki,2659.3,0.7306,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-05988,2025-08-23,BCBS,Dr. Kevin Reyes,2758.85,0.7306,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-09746,2026-04-03,BCBS,Dr. Kevin Berger,2766.36,0.7283,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-08546,2026-01-19,Cigna,Dr. Patricia Berger,2907.8,0.7273,CO-197,Authorization team: request retro-authorization or appeal
+CLM-06335,2025-09-06,Cigna,Dr. Robert Patel,3366.7,0.7253,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07250,2025-11-01,Medicare,Dr. Brian Whitfield,3335.95,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10589,2026-05-24,Medicare,Dr. David Fitzgerald,2792.46,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-07402,2025-11-12,Medicare,Dr. David Fitzgerald,2613.54,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-10880,2026-05-26,Medicare,Dr. Michelle Kowalski,2999.26,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-09047,2026-02-18,Medicare,Dr. Brian Whitfield,3394.99,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-08356,2025-11-10,Medicare,Dr. Michelle Kowalski,3173.9,0.7227,CO-197,Authorization team: request retro-authorization or appeal
+CLM-11106,2026-06-27,UnitedHealth,Dr. Laura Fitzgerald,2659.81,0.722,CO-50,Clinical documentation: appeal with records supporting medical necessity
+CLM-11936,2026-08-11,Medicare,Dr. Steven Kowalski,2788.95,0.7204,CO-197,Authorization team: request retro-authorization or appeal

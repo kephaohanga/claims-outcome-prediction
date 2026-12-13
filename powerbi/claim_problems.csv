@@ -1,0 +1,1130 @@
+claim_id,problem,owning_team,action
+CLM-05810,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05961,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07403,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05795,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05828,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05830,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05883,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05883,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06269,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-05753,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-05753,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05803,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05826,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05851,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-05851,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05689,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05888,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05928,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05954,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05987,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11166,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11727,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-05708,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-05766,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05787,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05805,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05768,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05881,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-05993,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06091,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06077,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-05772,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05892,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-05892,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05980,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06086,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06954,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05858,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-05988,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06358,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06095,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06071,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06161,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06025,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06025,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06174,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06178,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06182,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07573,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06070,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11987,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-05917,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06201,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06201,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06217,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06570,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-05944,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06018,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06024,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06094,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06216,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06271,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06004,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06090,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06307,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06248,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09436,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07089,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06148,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06331,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09574,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08173,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06069,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06335,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06337,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06252,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06550,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06316,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11465,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11465,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12011,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06411,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06437,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06491,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06146,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06268,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06444,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06444,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06565,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10607,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10847,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10847,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06279,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06458,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06193,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06198,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06918,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08538,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11771,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06250,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06251,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06379,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06427,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06466,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06928,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07605,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09530,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06312,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06380,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06276,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06349,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09392,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06797,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07185,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07185,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08351,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06300,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06549,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09818,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06498,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06616,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06666,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06758,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06424,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06584,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06630,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07079,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06412,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06639,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06460,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06489,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06497,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06607,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11978,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12083,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06439,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06475,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06613,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06650,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06721,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11883,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06572,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06642,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06737,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06740,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06740,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06503,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08749,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11144,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06723,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06757,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06631,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06743,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07125,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06518,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06677,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06716,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06795,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06750,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07044,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-06658,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06972,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12095,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06566,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06625,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06731,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06780,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07138,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07138,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07397,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09948,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09948,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06801,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06850,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07513,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10794,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-06679,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06710,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06774,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06833,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06925,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06939,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06741,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06977,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06691,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06736,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06756,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06770,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06775,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06943,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06870,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06902,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06937,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06951,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07074,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07227,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07687,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06901,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06792,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06847,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06805,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06805,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06842,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07090,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07126,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06936,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-06965,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07115,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07135,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06990,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07083,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06871,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-06915,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07031,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07191,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07525,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07525,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07843,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-06958,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11849,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07050,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07360,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07259,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07001,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07016,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07068,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07760,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-06989,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07329,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11380,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07245,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07248,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12007,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12007,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07250,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10230,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10230,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07333,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11130,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07203,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07160,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10353,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07069,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07104,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12051,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07122,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07449,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11952,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07290,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07434,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07704,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07892,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12141,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07281,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07334,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11998,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12030,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12093,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07608,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08356,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07399,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07402,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07872,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07872,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08594,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07229,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07229,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07497,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07294,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07591,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11958,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11958,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07264,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07351,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07405,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07511,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07511,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07937,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07479,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07509,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07509,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07568,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07459,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07324,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09565,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07311,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07315,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07325,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07571,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11485,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08354,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11850,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08685,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12116,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12140,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12140,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07679,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08051,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08498,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07411,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07592,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07698,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08886,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11330,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11908,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09138,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12048,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07521,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07617,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07617,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10712,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11969,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07464,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07672,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07703,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07720,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07572,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07572,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07586,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10194,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07515,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07576,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07779,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08052,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08131,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08149,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12000,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12071,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12071,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07638,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07654,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07726,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11033,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08935,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07620,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07643,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07615,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07625,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07824,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07885,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07711,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07711,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07873,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07891,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08770,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12157,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07678,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07706,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08847,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07812,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07846,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07846,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11546,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07674,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07780,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10760,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07970,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10021,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12155,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-07662,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07689,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07707,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07844,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07782,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07853,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07860,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07749,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-07959,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09812,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08268,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09073,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-07989,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07835,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07962,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08042,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09490,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09626,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08635,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-07813,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11370,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12138,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08081,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08221,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-07990,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08151,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12110,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12110,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08037,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08057,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09035,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08049,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08138,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08502,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10460,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07988,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08146,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08530,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08531,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08072,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08222,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08352,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09405,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08045,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08070,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08373,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08591,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08591,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11416,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11933,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11933,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-07975,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08241,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08251,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11671,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08035,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08916,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11960,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08096,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08015,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08308,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08309,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08462,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08573,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08573,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08125,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08153,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08077,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08126,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08328,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08372,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08402,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08431,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08574,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08102,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08311,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08311,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08323,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08365,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09957,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08337,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08176,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08205,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08256,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08166,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08169,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08433,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08184,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08214,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08275,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08348,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08452,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08592,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08592,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08423,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09981,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11477,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11937,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08476,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08415,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11977,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12081,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08273,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08501,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08382,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08394,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08409,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08546,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08555,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08590,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08595,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08595,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08284,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08507,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08380,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08583,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08508,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08593,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10538,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08427,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08522,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08647,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08647,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08361,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08541,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08707,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12117,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12173,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08392,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08445,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08422,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08581,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08665,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12034,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08759,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08512,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08519,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08603,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10182,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08524,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08524,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09126,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08526,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08769,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12107,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08739,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10514,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12184,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08576,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08687,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11993,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12100,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08682,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08732,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09279,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12049,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08719,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08984,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-08621,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08634,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08760,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08778,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08646,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08725,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08815,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08777,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12179,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08751,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08805,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08890,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12092,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08642,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08659,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08712,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08712,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08923,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08823,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08940,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10950,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08738,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10798,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11169,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08779,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08853,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08711,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08873,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08788,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-08814,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08833,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08966,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09155,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09155,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08785,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09092,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12137,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09047,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12026,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08921,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08944,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09019,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11009,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08958,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09078,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12190,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12192,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12192,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09128,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09128,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09164,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-08919,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08976,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09097,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09113,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09169,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12079,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08894,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08909,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08965,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-08965,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08960,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09136,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09137,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09282,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09419,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09559,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09109,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09157,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09181,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09208,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09261,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-08982,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09086,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09162,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09197,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10710,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12175,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12175,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12175,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12177,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12186,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-08957,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12096,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12096,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12172,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11251,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09042,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09115,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09116,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09182,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09195,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09089,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09351,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11284,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12154,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12209,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09061,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09087,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09125,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09344,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11988,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12015,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12015,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09788,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09189,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09339,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10290,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09313,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09454,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09153,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09203,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09218,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09256,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09343,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09415,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09220,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09245,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09291,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09443,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09347,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09379,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09400,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09400,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11136,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12035,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12194,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12194,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09476,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11060,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09425,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09906,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09505,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09524,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09550,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09550,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10616,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09366,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09503,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09545,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09595,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10472,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09605,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09612,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09620,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09355,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09441,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09479,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09487,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10891,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09385,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09396,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09635,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11426,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09428,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09428,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09549,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09488,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09880,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09421,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09656,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09673,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10344,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11108,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11401,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11401,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09584,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09585,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09609,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09458,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09427,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09513,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09735,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09568,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09817,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12174,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09474,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09506,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09535,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09777,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09489,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09716,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09746,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09832,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09707,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09791,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09841,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09921,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12102,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09715,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10465,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12101,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09873,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09578,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09603,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09603,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09672,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09912,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10427,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09622,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09659,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09860,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09864,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09882,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11927,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09781,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09865,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09867,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10153,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12170,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12170,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09750,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09875,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09940,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09940,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10012,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10772,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12220,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09729,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09977,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09978,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09874,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10272,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09756,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09742,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09766,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09799,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09892,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09915,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09980,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09980,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09993,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09853,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09811,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09935,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10070,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10614,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11822,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09780,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09901,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10008,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10212,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-09881,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-09881,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09920,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10079,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10109,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09852,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10075,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12088,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-09989,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10020,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10168,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-09949,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10036,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12158,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12216,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11904,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09975,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10027,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10064,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10183,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10649,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-09926,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09946,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11139,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-09979,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10100,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10637,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10184,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10218,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10011,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10206,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11888,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10134,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10208,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10324,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11999,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12204,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12204,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12204,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10065,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10076,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10090,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10254,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10061,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10180,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10280,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10082,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10275,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10288,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10330,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10441,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11919,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10241,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10339,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10339,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12201,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12201,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10258,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10351,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10473,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10511,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10968,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12163,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10262,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10431,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10684,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10552,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10500,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10522,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10532,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10566,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12196,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10358,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10440,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12203,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12224,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10483,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10544,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10545,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10635,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12222,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10397,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10423,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10559,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10628,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10357,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10420,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10428,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10540,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10647,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12118,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12153,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12153,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10574,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10728,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10436,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10417,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10609,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10704,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10539,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10572,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10589,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10601,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10683,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10416,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10486,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10489,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12114,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10505,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10643,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10880,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11021,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11917,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12181,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10627,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10981,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11148,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10688,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11005,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10502,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11651,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10529,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12151,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12151,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12215,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10581,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10776,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10776,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10776,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12217,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10548,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10605,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12078,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12078,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10658,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10727,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10855,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10749,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10770,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10756,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12050,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10709,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10711,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10754,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10774,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10908,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10908,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10926,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11107,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10641,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10746,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11619,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11678,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12189,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10668,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10787,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10800,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12208,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10846,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10871,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10905,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10992,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12161,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10963,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12167,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12227,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12227,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10919,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11303,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-10920,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10995,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11286,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11687,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12105,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10845,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11028,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12218,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10942,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12210,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-10902,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11140,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11208,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12098,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12188,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12188,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10873,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-10873,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10873,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11063,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-10894,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-10900,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-10962,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11242,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12223,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11076,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12019,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11067,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11150,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11110,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11227,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12195,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12230,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11088,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11090,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11014,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11014,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11106,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11111,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11111,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11647,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11676,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11225,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11258,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11001,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11467,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11563,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11657,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12235,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12235,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12211,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12221,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11059,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11271,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12178,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12231,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11047,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11066,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11070,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11131,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12200,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11203,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11203,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11347,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11356,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11708,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11708,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11120,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11177,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11282,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11282,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11309,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12044,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11196,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11564,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11971,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11971,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11971,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11215,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11326,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11326,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11361,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11365,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12062,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11358,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11446,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11448,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12075,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12075,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12233,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11418,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11979,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11291,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11340,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12232,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11417,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11490,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11547,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11890,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11890,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11561,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12054,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12150,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11382,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12226,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11437,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12164,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11395,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11488,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12183,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11331,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11414,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11414,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11556,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12234,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12234,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11368,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11549,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11892,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11377,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11442,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11663,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11682,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11891,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12061,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12198,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11611,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11635,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11961,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11961,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11399,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11457,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11475,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11677,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11730,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11433,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11706,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11753,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11756,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11756,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12185,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11487,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11586,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11586,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12070,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11645,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11834,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12191,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11574,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11680,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11523,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11601,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11839,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11840,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11745,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11815,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11984,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11984,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11576,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11578,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11625,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11955,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12073,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12132,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11631,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11631,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11690,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11722,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12236,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11705,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11867,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-11720,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11749,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11755,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11767,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11767,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11851,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11774,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11808,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12038,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12238,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12239,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11876,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11881,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11754,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-11823,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-11844,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-12219,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11936,No prior authorization,Authorization team,Obtain authorization or request retro-authorization
+CLM-12237,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12237,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12240,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12240,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12240,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-11843,ICD/CPT mismatch,Coding review,Correct the ICD-10/CPT pairing against the documentation
+CLM-11932,Missing required field,Front desk / registration,Add the missing field (see missing_field_type)
+CLM-12012,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit
+CLM-12225,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-12213,Past timely filing limit,Billing,Check for a timely-filing exception and attach proof; otherwise prepare write-off
+CLM-11885,Diagnosis fails coverage criteria,Clinical documentation,Query the provider for documentation that supports medical necessity
+CLM-12108,Duplicate submission,Billing,Confirm an identical claim was already sent; do not resubmit

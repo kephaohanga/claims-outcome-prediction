@@ -1,0 +1,471 @@
+[
+  {
+    "id": 1,
+    "icd10": "S06.5X9A",
+    "diagnosis": "Traumatic subdural hemorrhage with loss of consciousness of unspecified duration, initial encounter",
+    "cpt": "70450",
+    "procedure": "CT of the head or brain without contrast"
+  },
+  {
+    "id": 2,
+    "icd10": "K43.6",
+    "diagnosis": "Ventral hernia with obstruction, without gangrene",
+    "cpt": "49594",
+    "procedure": "Initial repair of incarcerated anterior abdominal hernia, 3 cm to 10 cm"
+  },
+  {
+    "id": 3,
+    "icd10": "K40.90",
+    "diagnosis": "Unilateral inguinal hernia without obstruction or gangrene, not recurrent",
+    "cpt": "49505-LT",
+    "procedure": "Initial open repair of left inguinal hernia, patient age 5 years or older"
+  },
+  {
+    "id": 4,
+    "icd10": "J35.01",
+    "diagnosis": "Chronic tonsillitis",
+    "cpt": "42826",
+    "procedure": "Tonsillectomy, patient age 12 years or older"
+  },
+  {
+    "id": 5,
+    "icd10": "K40.30",
+    "diagnosis": "Unilateral inguinal hernia with obstruction, without gangrene, not recurrent",
+    "cpt": "49507-LT",
+    "procedure": "Initial open repair of incarcerated left inguinal hernia, patient age 5 years or older"
+  },
+  {
+    "id": 6,
+    "icd10": "K80.20",
+    "diagnosis": "Calculus of gallbladder without cholecystitis or obstruction",
+    "cpt": "47562",
+    "procedure": "Laparoscopic cholecystectomy"
+  },
+  {
+    "id": 7,
+    "icd10": "M17.11",
+    "diagnosis": "Unilateral primary osteoarthritis, right knee",
+    "cpt": "27447-RT",
+    "procedure": "Right total knee arthroplasty"
+  },
+  {
+    "id": 8,
+    "icd10": "S42.022A",
+    "diagnosis": "Displaced fracture of shaft of left clavicle, initial encounter for closed fracture",
+    "cpt": "23515-LT",
+    "procedure": "Open treatment of left clavicular fracture with internal fixation"
+  },
+  {
+    "id": 9,
+    "icd10": "M23.252",
+    "diagnosis": "Derangement of posterior horn of lateral meniscus due to old tear or injury, left knee",
+    "cpt": "29882-LT",
+    "procedure": "Arthroscopic repair of left lateral meniscus"
+  },
+  {
+    "id": 10,
+    "icd10": "S52.571A",
+    "diagnosis": "Other intra-articular fracture of lower end of right radius, initial encounter for closed fracture",
+    "cpt": "25609-RT",
+    "procedure": "Open treatment of right distal radial intra-articular fracture with fixation of three or more fragments"
+  },
+  {
+    "id": 11,
+    "icd10": "M66.252",
+    "diagnosis": "Spontaneous rupture of extensor tendons, left thigh",
+    "cpt": "27385-LT",
+    "procedure": "Primary repair of left quadriceps tendon"
+  },
+  {
+    "id": 12,
+    "icd10": "R55",
+    "diagnosis": "Syncope and collapse",
+    "cpt": "33285",
+    "procedure": "Insertion of a subcutaneous cardiac rhythm monitor"
+  },
+  {
+    "id": 13,
+    "icd10": "I74.2",
+    "diagnosis": "Embolism and thrombosis of arteries of the upper extremities",
+    "cpt": "34101",
+    "procedure": "Open embolectomy or thrombectomy of axillary and brachial arteries"
+  },
+  {
+    "id": 14,
+    "icd10": "I70.261",
+    "diagnosis": "Atherosclerosis of native arteries of right leg with gangrene",
+    "cpt": "35571-RT",
+    "procedure": "Popliteal-to-distal lower-extremity bypass using autogenous vein"
+  },
+  {
+    "id": 15,
+    "icd10": "S72.352A",
+    "diagnosis": "Displaced comminuted fracture of shaft of left femur, initial encounter for closed fracture",
+    "cpt": "27506-LT",
+    "procedure": "Open treatment of left femoral shaft fracture with intramedullary implant"
+  },
+  {
+    "id": 16,
+    "icd10": "S82.251A",
+    "diagnosis": "Displaced comminuted fracture of shaft of right tibia, initial encounter for closed fracture",
+    "cpt": "27759-RT",
+    "procedure": "Treatment of right tibial shaft fracture with intramedullary implant"
+  },
+  {
+    "id": 17,
+    "icd10": "M17.0",
+    "diagnosis": "Bilateral primary osteoarthritis of knee",
+    "cpt": "27447-50",
+    "procedure": "Bilateral total knee arthroplasty"
+  },
+  {
+    "id": 18,
+    "icd10": "S43.005A",
+    "diagnosis": "Unspecified dislocation of left shoulder joint, initial encounter",
+    "cpt": "23655-LT",
+    "procedure": "Closed treatment of left shoulder dislocation with manipulation requiring anesthesia"
+  },
+  {
+    "id": 19,
+    "icd10": "M23.52",
+    "diagnosis": "Chronic instability of left knee",
+    "cpt": "29888-LT",
+    "procedure": "Arthroscopic reconstruction of left anterior cruciate ligament"
+  },
+  {
+    "id": 20,
+    "icd10": "S62.317A",
+    "diagnosis": "Displaced fracture of base of fifth metacarpal bone, left hand, initial encounter for closed fracture",
+    "cpt": "26608-LT",
+    "procedure": "Percutaneous skeletal fixation of left fifth metacarpal fracture"
+  },
+  {
+    "id": 21,
+    "icd10": "M16.11",
+    "diagnosis": "Unilateral primary osteoarthritis, right hip",
+    "cpt": "27130-RT",
+    "procedure": "Right total hip arthroplasty"
+  },
+  {
+    "id": 22,
+    "icd10": "M17.11",
+    "diagnosis": "Unilateral primary osteoarthritis, right knee",
+    "cpt": "29877-RT",
+    "procedure": "Arthroscopic debridement or shaving of right knee articular cartilage"
+  },
+  {
+    "id": 23,
+    "icd10": "E11.52",
+    "diagnosis": "Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene",
+    "cpt": "28820-T7",
+    "procedure": "Amputation of right third toe at metatarsophalangeal joint"
+  },
+  {
+    "id": 24,
+    "icd10": "T84.84XA",
+    "diagnosis": "Pain due to internal orthopedic prosthetic device, implant, or graft, initial encounter",
+    "cpt": "20680-RT",
+    "procedure": "Removal of deep internal fixation device from right hip"
+  },
+  {
+    "id": 28,
+    "icd10": "H65.23",
+    "diagnosis": "Chronic bilateral serous otitis media",
+    "cpt": "69436-50",
+    "procedure": "Bilateral tympanostomy tube placement under general anesthesia"
+  },
+  {
+    "id": 29,
+    "icd10": "I48.91",
+    "diagnosis": "Unspecified atrial fibrillation",
+    "cpt": "93000",
+    "procedure": "12-lead electrocardiogram with interpretation and report"
+  },
+  {
+    "id": 30,
+    "icd10": "I25.10",
+    "diagnosis": "Atherosclerotic heart disease of native coronary artery without angina",
+    "cpt": "93458",
+    "procedure": "Left-heart catheterization with coronary angiography"
+  },
+  {
+    "id": 31,
+    "icd10": "R00.2",
+    "diagnosis": "Palpitations",
+    "cpt": "93224",
+    "procedure": "External ECG monitoring for up to 48 hours, including recording, analysis, review, and report"
+  },
+  {
+    "id": 32,
+    "icd10": "J45.40",
+    "diagnosis": "Moderate persistent asthma, uncomplicated",
+    "cpt": "94010",
+    "procedure": "Spirometry including flow-volume loop"
+  },
+  {
+    "id": 33,
+    "icd10": "G47.33",
+    "diagnosis": "Obstructive sleep apnea",
+    "cpt": "95811",
+    "procedure": "Attended sleep study with PAP titration"
+  },
+  {
+    "id": 34,
+    "icd10": "K21.9",
+    "diagnosis": "Gastroesophageal reflux disease without esophagitis",
+    "cpt": "43235",
+    "procedure": "Diagnostic upper gastrointestinal endoscopy"
+  },
+  {
+    "id": 35,
+    "icd10": "Z12.11",
+    "diagnosis": "Encounter for screening for malignant neoplasm of colon",
+    "cpt": "45378",
+    "procedure": "Colonoscopy, flexible, diagnostic"
+  },
+  {
+    "id": 36,
+    "icd10": "M16.12",
+    "diagnosis": "Unilateral primary osteoarthritis, left hip",
+    "cpt": "27130-LT",
+    "procedure": "Left total hip arthroplasty"
+  },
+  {
+    "id": 37,
+    "icd10": "S52.502A",
+    "diagnosis": "Unspecified fracture of lower end of left radius, initial encounter, closed",
+    "cpt": "25600-LT",
+    "procedure": "Closed treatment of distal radial fracture without manipulation"
+  },
+  {
+    "id": 38,
+    "icd10": "M75.101",
+    "diagnosis": "Unspecified rotator cuff tear or rupture of right shoulder, not traumatic",
+    "cpt": "29827-RT",
+    "procedure": "Arthroscopic rotator cuff repair"
+  },
+  {
+    "id": 39,
+    "icd10": "J34.2",
+    "diagnosis": "Deviated nasal septum",
+    "cpt": "30520",
+    "procedure": "Septoplasty with submucous septal resection"
+  },
+  {
+    "id": 40,
+    "icd10": "H90.3",
+    "diagnosis": "Bilateral sensorineural hearing loss",
+    "cpt": "92557",
+    "procedure": "Comprehensive pure-tone and speech audiometry"
+  },
+  {
+    "id": 41,
+    "icd10": "H25.11",
+    "diagnosis": "Age-related nuclear cataract, right eye",
+    "cpt": "66984-RT",
+    "procedure": "Cataract extraction with intraocular lens insertion"
+  },
+  {
+    "id": 42,
+    "icd10": "H40.1111",
+    "diagnosis": "Primary open-angle glaucoma, right eye, mild stage",
+    "cpt": "92133",
+    "procedure": "Optical coherence tomography of optic nerve, unilateral or bilateral"
+  },
+  {
+    "id": 43,
+    "icd10": "E11.3293",
+    "diagnosis": "Type 2 diabetes with mild nonproliferative retinopathy without macular edema, bilateral",
+    "cpt": "92250",
+    "procedure": "Fundus photography with interpretation and report"
+  },
+  {
+    "id": 44,
+    "icd10": "C44.319",
+    "diagnosis": "Basal cell carcinoma of other parts of face",
+    "cpt": "17311",
+    "procedure": "Mohs surgery, first stage, head/neck/hands/feet/genitalia"
+  },
+  {
+    "id": 45,
+    "icd10": "L82.0",
+    "diagnosis": "Inflamed seborrheic keratosis",
+    "cpt": "17110",
+    "procedure": "Destruction of up to 14 benign skin lesions"
+  },
+  {
+    "id": 46,
+    "icd10": "D48.5",
+    "diagnosis": "Neoplasm of uncertain behavior of skin",
+    "cpt": "11102",
+    "procedure": "Tangential skin biopsy of one lesion"
+  },
+  {
+    "id": 47,
+    "icd10": "R31.0",
+    "diagnosis": "Gross hematuria",
+    "cpt": "52000",
+    "procedure": "Diagnostic cystoscopy"
+  },
+  {
+    "id": 48,
+    "icd10": "N20.0",
+    "diagnosis": "Kidney stone",
+    "cpt": "50590",
+    "procedure": "Extracorporeal shock-wave lithotripsy"
+  },
+  {
+    "id": 49,
+    "icd10": "C61",
+    "diagnosis": "Malignant neoplasm of prostate",
+    "cpt": "55700",
+    "procedure": "Needle biopsy of prostate"
+  },
+  {
+    "id": 50,
+    "icd10": "Z12.4",
+    "diagnosis": "Encounter for screening for malignant neoplasm of cervix",
+    "cpt": "88142",
+    "procedure": "Cervical or vaginal cytopathology, manual screening"
+  },
+  {
+    "id": 51,
+    "icd10": "N92.0",
+    "diagnosis": "Excessive and frequent menstruation with regular cycle",
+    "cpt": "58100",
+    "procedure": "Endometrial biopsy"
+  },
+  {
+    "id": 52,
+    "icd10": "D25.1",
+    "diagnosis": "Intramural leiomyoma of uterus",
+    "cpt": "58571",
+    "procedure": "Laparoscopic total hysterectomy for uterus 250 g or less"
+  },
+  {
+    "id": 53,
+    "icd10": "E04.1",
+    "diagnosis": "Nontoxic single thyroid nodule",
+    "cpt": "76536",
+    "procedure": "Ultrasound of soft tissues of head and neck"
+  },
+  {
+    "id": 54,
+    "icd10": "E11.9",
+    "diagnosis": "Type 2 diabetes mellitus without complications",
+    "cpt": "83036",
+    "procedure": "Hemoglobin A1c laboratory test"
+  },
+  {
+    "id": 55,
+    "icd10": "F32.1",
+    "diagnosis": "Major depressive disorder, single episode, moderate",
+    "cpt": "90834",
+    "procedure": "Individual psychotherapy, 45 minutes"
+  },
+  {
+    "id": 56,
+    "icd10": "F90.2",
+    "diagnosis": "Attention-deficit hyperactivity disorder, combined type",
+    "cpt": "96127",
+    "procedure": "Brief emotional or behavioral assessment with scoring"
+  },
+  {
+    "id": 57,
+    "icd10": "M17.12",
+    "diagnosis": "Unilateral primary osteoarthritis, left knee",
+    "cpt": "20610-LT",
+    "procedure": "Aspiration or injection of left major joint or bursa"
+  },
+  {
+    "id": 58,
+    "icd10": "M47.816",
+    "diagnosis": "Spondylosis without myelopathy or radiculopathy, lumbar region",
+    "cpt": "64493",
+    "procedure": "Lumbar/sacral facet joint injection, first level"
+  },
+  {
+    "id": 59,
+    "icd10": "M20.11",
+    "diagnosis": "Hallux valgus, right foot",
+    "cpt": "28296-RT",
+    "procedure": "Correction of hallux valgus with distal metatarsal osteotomy"
+  },
+  {
+    "id": 60,
+    "icd10": "L60.0",
+    "diagnosis": "Ingrown nail",
+    "cpt": "11730",
+    "procedure": "Partial or complete nail plate avulsion, one nail"
+  },
+  {
+    "id": 61,
+    "icd10": "I83.811",
+    "diagnosis": "Varicose veins of right lower extremity with pain",
+    "cpt": "36475-RT",
+    "procedure": "Endovenous radiofrequency ablation of first treated vein, right leg"
+  },
+  {
+    "id": 62,
+    "icd10": "I70.213",
+    "diagnosis": "Atherosclerosis of native arteries of extremities with intermittent claudication, bilateral legs",
+    "cpt": "93925",
+    "procedure": "Complete bilateral lower-extremity arterial duplex study"
+  },
+  {
+    "id": 63,
+    "icd10": "R91.1",
+    "diagnosis": "Solitary pulmonary nodule",
+    "cpt": "71250",
+    "procedure": "Chest CT without contrast"
+  },
+  {
+    "id": 64,
+    "icd10": "R10.11",
+    "diagnosis": "Right upper-quadrant abdominal pain",
+    "cpt": "76705",
+    "procedure": "Limited abdominal ultrasound"
+  },
+  {
+    "id": 65,
+    "icd10": "N63.10",
+    "diagnosis": "Unspecified lump in right breast",
+    "cpt": "77065-RT",
+    "procedure": "Unilateral diagnostic mammography, including computer-aided detection when performed, right breast"
+  },
+  {
+    "id": 66,
+    "icd10": "C50.911",
+    "diagnosis": "Malignant neoplasm of unspecified site of right female breast",
+    "cpt": "19301-RT",
+    "procedure": "Partial mastectomy"
+  },
+  {
+    "id": 67,
+    "icd10": "C18.9",
+    "diagnosis": "Malignant neoplasm of colon, unspecified",
+    "cpt": "44140",
+    "procedure": "Partial colectomy with anastomosis"
+  },
+  {
+    "id": 68,
+    "icd10": "N18.6",
+    "diagnosis": "End-stage renal disease",
+    "cpt": "90960",
+    "procedure": "Monthly ESRD services for patient age 20 or older with four or more face-to-face visits"
+  },
+  {
+    "id": 69,
+    "icd10": "S01.80XA",
+    "diagnosis": "Open wound of other part of head, initial encounter",
+    "cpt": "12011",
+    "procedure": "Simple repair of superficial facial wound, 2.5 cm or less"
+  },
+  {
+    "id": 70,
+    "icd10": "J30.1",
+    "diagnosis": "Allergic rhinitis due to pollen",
+    "cpt": "95004",
+    "procedure": "Percutaneous allergy skin testing with allergenic extracts, per test"
+  }
+]

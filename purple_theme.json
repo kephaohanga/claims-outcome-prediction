@@ -1,0 +1,13 @@
+{
+  "name": "Claims Purple",
+  "dataColors": ["#6B007B", "#B05FBF", "#E0A6E8", "#3D3D3D", "#8C8C8C", "#D9822B", "#2E8B57", "#C0392B"],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#6B007B",
+  "good": "#2E8B57",
+  "neutral": "#D9822B",
+  "bad": "#C0392B",
+  "maximum": "#6B007B",
+  "center": "#E0A6E8",
+  "minimum": "#FFFFFF"
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Old versions and backups
+*_v1.py
+*_v2.py
+README_v*.md
+*- Copy*
+
+# Power BI and Office temporary files
+*.pbix.bak
+~$*
+
+# Windows and editor files
+Thumbs.db
+desktop.ini
+.vscode/
